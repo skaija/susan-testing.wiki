@@ -24,3 +24,5 @@ This tutorial explains how to get a Docker version of the SmartMet Server and ho
 
 
 5. Start the smartmet server locally by running the docker run command. This will create and start a container with name smartmetserver: **docker run -d --restart=always --name smartmetserver -v $HOME/data:/smartmet/data \ -p 8080:80 meteofi/smartmetserver**
+
+_I'm wondering if this command needs to be modified..._
