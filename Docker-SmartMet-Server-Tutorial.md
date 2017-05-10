@@ -7,7 +7,16 @@ This tutorial explains how to get SmartMet Server from Docker and how to configu
 1. Go to: https://hub.docker.com/
 2. Search for Smartmet and you will get a page like below:
 
+![](https://github.com/skaija/susan-testing/blob/master/Smartmet%20public.PNG)
 
+3. Get the image by pulling the fmidev/smartmetserver: **docker pull fmidev/smartmetserver**
 
+_Add a pic from the linux sever_
+
+4. Verify the image is there: **docker images**
+
+_Add a pic from the linux sever_
+
+5. Start the smartmet server locally by the docker run command: **docker run -d --restart=always --name smartmetserver -v $HOME/data:/smartmet/data \ -p 8080:80 meteofi/smartmetserver**
 
 
