@@ -2,6 +2,10 @@
 
 This tutorial explains how to get a Docker version of the SmartMet Server and how to configure it.
 
+## Prereqs
+
+Docker software has been installed already.
+
 ## Getting Docker version of the SmartMet Server
 
 1. Go to the place where public Docker contents are: https://hub.docker.com/
