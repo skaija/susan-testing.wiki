@@ -27,6 +27,8 @@ Docker software has been installed already.
 ![](https://github.com/skaija/susan-testing/blob/master/Docker%20images.PNG)
 
 
-5. Start the smartmet server locally by running the docker run command. This will create and start a container with name smartmetserver: **docker run -d --restart=always --name smartmetserver -v $HOME/data:/smartmet/data \ -p 8080:80 meteofi/smartmetserver**
+5. Start the SmartMet server locally by running the **docker run** command. The command first creates a writeable container layer (smartmetserver) over the specified image (meteofi/smartmetserver), and then starts it using the specified command. Using the command below also makes the container to run in background (-d), get restarted always regardless of the exit status, use folder $HOME/data:/smartmet/data and bind port 80 of the container to port 8080 on the host machine.
+
+**docker run -d --restart=always --name smartmetserver -v $HOME/data:/smartmet/data \ -p 8080:80 meteofi/smartmetserver**
 
 _I'm wondering if this command needs to be modified..._
