@@ -51,6 +51,10 @@ b. Or you can get the existing image of fmidev/smartmetserver by using command:
 
 https://github.com/fmidev/opendata-resources/tree/master/examples/fmiopendata-client/python
 
-7. Test your container with timeseries plugin:
+7. Change data to querydata using the instructions you can find from:
+
+https://github.com/fmidev/smartmet-qdtools/wiki/gribtoqd
+
+8. Test your container with timeseries plugin:
 
 http://container-ip:8080//timeseries?producer=hirlam&lonlat=24.94,60.17&param=time,temperature,pressure
