@@ -41,8 +41,13 @@ b. Or you can get the existing image of fmidev/smartmetserver by using command:
 * Starts the container
 * Makes the container to run in the background (-d)
 * Gets it restarted always regardless of the exit status
-* Uses folder /smartmet/data:/smartmet/data for data
+* Uses folder /smartmet/data for data
 * Uses folder $HOME/docker-smartmetserver/smartmetconf:/etc/smartmet for configuration files if they are located on your host machine
 * Binds port 80 of the container to port 8080 on the host machine.
 
 **docker run -d --restart=always --name smartmetserver -v /smartmet/data:/smartmet/data -v $HOME/docker-smartmetserver/smartmetconf:/etc/smartmet -p 8080:80 fmidev/smartmetserver**
+
+6. Get data using the script you can find from:
+
+https://github.com/fmidev/opendata-resources/tree/master/examples/fmiopendata-client/python
+
