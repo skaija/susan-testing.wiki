@@ -1,6 +1,6 @@
 # Tutorial
 
-This tutorial explains how to get a Docker version of the SmartMet Server.
+This tutorial explains how to get Docker version of the SmartMet Server.
 
 ## Prereqs
 
