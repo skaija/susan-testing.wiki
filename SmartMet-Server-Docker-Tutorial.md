@@ -19,9 +19,11 @@ Docker software has been installed on some Linux server where you have access to
 
 a. You can build a fresh image by using **docker build** command. The command below will create a fresh image from a dockerfile.
 
-** docker build --no-cache -t fmidev/smartmetserver **
+**docker build --no-cache -t fmidev/smartmetserver**
 
-b. Or you can get the existing image of fmidev/smartmetserver by using command: docker pull fmidev/smartmetserver
+b. Or you can get the existing image of fmidev/smartmetserver by using command: 
+
+**docker pull fmidev/smartmetserver**
 
 
 ![](https://github.com/skaija/susan-testing/blob/master/Docker%20pull.PNG)
