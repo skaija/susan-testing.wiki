@@ -4,18 +4,24 @@ This tutorial explains how to get Docker version of the SmartMet Server.
 
 ## Prereqs
 
-Docker software has been installed on some Linux server already.
+Docker software has been installed on some Linux server where you have access to already.
 
 ## Getting Docker version of the SmartMet Server
 
-1. Go to the place where public Docker contents are: https://hub.docker.com/
+1. Go to the place where public Docker contents are: https://hub.docker.com/ to verify what is available
 2. Search for Smartmet and you will get a page like below:
 
 
 ![](https://github.com/skaija/susan-testing/blob/master/Smartmet%20public.PNG)
 
 
-3. You can get the image of fmidev/smartmetserver by using command: **docker pull fmidev/smartmetserver**
+3. There are two ways to create the docker image
+
+a. You can build a fresh image by using **docker build** command. The command below will create a fresh image from a dockerfile.
+
+** docker build --no-cache -t fmidev/smartmetserver **
+
+b. Or you can get the existing image of fmidev/smartmetserver by using command: docker pull fmidev/smartmetserver
 
 
 ![](https://github.com/skaija/susan-testing/blob/master/Docker%20pull.PNG)
