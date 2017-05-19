@@ -27,12 +27,14 @@ Docker software has been installed on some Linux server already.
 ![](https://github.com/skaija/susan-testing/blob/master/Docker%20images.PNG)
 
 
-5. Start the SmartMet server locally by running the **docker run** command. The command first creates a writeable container layer (smartmetserver) over the specified image (fmidev/smartmetserver), and then starts it using the specified command. Using the **docker run** command below does the following:
+5. Start the SmartMet server locally by running the **docker run** command. Command below will do the following:
 
-* makes the container to run in the background (-d)
-* gets it restarted always regardless of the exit status
-* uses folder /smartmet/data:/smartmet/data for data
-* uses folder $HOME/docker-smartmetserver/smartmetconf:/etc/smartmet for configuration files if they are located on your host machine
-* binds port 80 of the container to port 8080 on the host machine.
+* Creates a writeable container layer (smartmetserver) over the specified image (fmidev/smartmetserver)
+* Starts the container
+* Makes the container to run in the background (-d)
+* Gets it restarted always regardless of the exit status
+* Uses folder /smartmet/data:/smartmet/data for data
+* Uses folder $HOME/docker-smartmetserver/smartmetconf:/etc/smartmet for configuration files if they are located on your host machine
+* Binds port 80 of the container to port 8080 on the host machine.
 
 **docker run -d --restart=always --name smartmetserver -v /smartmet/data:/smartmet/data -v $HOME/docker-smartmetserver/smartmetconf:/etc/smartmet -p 8080:80 fmidev/smartmetserver**
