@@ -9,7 +9,7 @@ Docker software has been installed on some Linux server where you have access to
 ## Getting Docker version of the SmartMet Server
 
 1. Go to the place where public Docker contents are: https://hub.docker.com/ to verify what is available
-2. Search for Smartmet and you will get a page like below:
+2. Search for Smartmet and you will get a page like below. Select fmidev/smartmetserver.
 
 
 ![](https://github.com/skaija/susan-testing/blob/master/Smartmet%20public.PNG)
