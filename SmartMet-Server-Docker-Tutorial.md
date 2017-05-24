@@ -35,14 +35,19 @@ b. Or you can get the existing image of fmidev/smartmetserver by using command:
 ![](https://github.com/skaija/susan-testing/blob/master/Docker%20images.PNG)
 
 
-5. Start the SmartMet server locally by running the **docker run** command. Command below will do the following:
+5. Get configuration files to your host machine before you create the container. This is useful in case you will need to remove the container and recreate it with new parameters for some reason later (existing container cannot be changed). That way you will not loose the configuration done already even if the container is removed.
+
+git clone https://github.com/fmidev/docker-smartmetserver.git
+
+6. Start the SmartMet server locally by running the **docker run** command. Command below will do the following:
 
 * Creates a writeable container layer (smartmetserver) over the specified image (fmidev/smartmetserver)
-* Starts the container
+* Starts the smartmetserver container
 * Makes the container to run in the background (-d)
 * Gets it restarted always regardless of the exit status
-* Uses folder /smartmet/data for data
-* Uses folder $HOME/docker-smartmetserver/smartmetconf:/etc/smartmet for configuration files if they are located on your host machine
+* Uses folder /smartmet/data inside the container for data
+* Uses folder $HOME/docker-smartmetserver/smartmetconf:/etc/smartmet for configuration files
+(files were retrieved in step 5 already)
 * Binds port 80 of the container to port 8080 on the host machine.
 
 **docker run -d --restart=always --name smartmetserver -v /smartmet/data:/smartmet/data -v $HOME/docker-smartmetserver/smartmetconf:/etc/smartmet -p 8080:80 fmidev/smartmetserver**
