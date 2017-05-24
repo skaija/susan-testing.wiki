@@ -52,7 +52,15 @@ git clone https://github.com/fmidev/docker-smartmetserver.git
 
 **docker run -d --restart=always --name smartmetserver -v /smartmet/data:/smartmet/data -v $HOME/docker-smartmetserver/smartmetconf:/etc/smartmet -p 8080:80 fmidev/smartmetserver**
 
-7. Get data using the script you can find from:
+7. Test your container with example below that should return some Broadcast Cluster Information:
+
+http://hostname:8080/admin?what=clusterinfo
+
+Note! replace hostname with your host machine name, by localhost or by host-ip. This depends on where you have the container you are using.
+
+**Additional steps:**
+
+7. You can get data from external sources using the script you can find from:
 
 https://github.com/fmidev/opendata-resources/tree/master/examples/fmiopendata-client/python
 
@@ -60,8 +68,4 @@ https://github.com/fmidev/opendata-resources/tree/master/examples/fmiopendata-cl
 
 https://github.com/fmidev/smartmet-qdtools/wiki/gribtoqd
 
-9. Test your container with example below that should return some Broadcast Cluster Information:
-
-http://hostname:8080/admin?what=clusterinfo
-
-Note! replace hostname with your host machine name, by localhost or by host-ip. This depends on where you have you have the container you are using.
+This is needed when data is imported from external sources to SmartMet-system.
