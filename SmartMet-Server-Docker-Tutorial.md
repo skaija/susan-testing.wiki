@@ -60,6 +60,8 @@ https://github.com/fmidev/opendata-resources/tree/master/examples/fmiopendata-cl
 
 https://github.com/fmidev/smartmet-qdtools/wiki/gribtoqd
 
-9. Test your container with timeseries plugin:
+9. Test your container with example below that should return some Broadcast Cluster Information:
 
-http://container-ip:8080//timeseries?producer=hirlam&lonlat=24.94,60.17&param=time,temperature,pressure
+http://hostname:8080/admin?what=clusterinfo
+
+Note! replace hostname with your host machine name, by localhost or by host-ip. This depends on where you have you have the container you are using.
