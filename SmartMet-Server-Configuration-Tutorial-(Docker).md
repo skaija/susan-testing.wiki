@@ -12,6 +12,8 @@ The purpose of the main configuration file "smartmet.conf " is to define which p
 
  /$HOME/dcoker-smartmetserver/smartmetconf
 
+But inside Docker they show up at /etc/smartmet.
+
 1.	Check what engines and plugins you have: less smartmet.conf
 2.	Find attribute engines. Engines configuration will look something like this:
 
