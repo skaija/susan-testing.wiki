@@ -12,10 +12,8 @@ The purpose of the main configuration file "smartmet.conf " is to define which p
 
  /$HOME/dcoker-smartmetserver/smartmetconf
 
-1.	Start to edit file smartmet.conf using some text editor like nano: nano smartmet.conf
-2.	Find attribute engines and change the default folder paths to match your own structure. 
-
-Engines configuration will look something like this:
+1.	Check what engines and plugins you have: less smartmet.conf
+2.	Find attribute engines. Engines configuration will look something like this:
 
 ```
 engines:
@@ -44,9 +42,7 @@ engines:
         };
 };
 ```
-3.	Find attribute plugins and change the default folder paths to match your own structure. 
-
-Plugins configuration will look something like this:
+3.	Find attribute plugins. Plugins configuration will look something like this:
 
 ```
 plugins:
@@ -66,4 +62,6 @@ plugins:
         wms:
         {
                 configfile      = "/etc/smartmet/plugins/wms.conf";
+        };
+};
 ```
