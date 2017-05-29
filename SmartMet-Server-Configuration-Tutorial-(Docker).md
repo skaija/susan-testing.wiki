@@ -8,7 +8,7 @@ Docker software has been installed on some Linux server where you have access to
 
 ### File smartmet.conf
 
-The main configuration file is smartmet.conf. If you followed the “SmartMet Server Tutorial (Docker)” you have your configuration folders and files in the host machine at:
+The purpose of the main configuration file "smartmet.conf " is to define which plugins and engines are to be loaded when the server starts. It also defines the configuration files these plugins and engines are using. If you followed the “SmartMet Server Tutorial (Docker)” you have your configuration folders and files in the host machine at:
 
  /$HOME/dcoker-smartmetserver/smartmetconf
 
