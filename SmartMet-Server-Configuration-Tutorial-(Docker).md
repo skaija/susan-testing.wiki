@@ -5,3 +5,42 @@ This tutorial explains how to configure the docker version of the SmartMet Serve
 ## Prereqs
 
 Docker software has been installed on some Linux server where you have access to already and the smartmerserver docker container is up and running.
+
+### File smartmet.conf
+
+The main configuration file is smartmet.conf. If you followed the “SmartMet Server Tutorial (Docker)” you have your configuration folders and files on the host machine at:
+
+ /$HOME/dcoker-smartmetserver/smartmetconf
+
+1.	Start to edit file smartmet.conf using some text editor like nano: nano smartmet.conf
+2.	Find attribute engines and change the default folder paths to match your own structure. 
+
+Engines configuration will look something like this:
+
+```
+engines:
+{
+        sputnik:
+        {
+                configfile      = "/etc/smartmet/engines/sputnik.conf";
+        };
+        contour:
+        {
+                configfile      = "/etc/smartmet/engines/contour.conf";
+        };
+        geonames:
+        {
+                disabled        = false;
+                configfile      = "/etc/smartmet/engines/geonames.conf";
+        };
+        gis:
+        {
+                disabled        = false;
+                configfile      = "/etc/smartmet/engines/gis.conf";
+        };
+        querydata:
+        {
+                configfile      = "/etc/smartmet/engines/querydata.conf";
+        };
+};
+```
