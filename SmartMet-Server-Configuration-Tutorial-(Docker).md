@@ -44,3 +44,26 @@ engines:
         };
 };
 ```
+3.	Find attribute plugins and change the default folder paths to match your own structure. 
+
+Plugins configuration will look something like this:
+
+```
+plugins:
+{
+        admin:
+        {
+                configfile      = "/etc/smartmet/plugins/admin.conf";
+        };
+        download:
+        {
+                configfile      = "/etc/smartmet/plugins/download.conf";
+        };
+        timeseries:
+        {
+                configfile      = "/etc/smartmet/plugins/timeseries.conf";
+        };
+        wms:
+        {
+                configfile      = "/etc/smartmet/plugins/wms.conf";
+```
