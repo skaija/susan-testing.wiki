@@ -8,7 +8,9 @@ Docker software has been installed on some Linux server where you have access to
 
 ### File timeseries.conf
 
-Review the file. It look something like this:
+Review the file: $ less timeseries.conf 
+
+It look something like this:
 
 ![](https://github.com/skaija/susan-testing/blob/master/TimeSeriesConf.PNG)
 
