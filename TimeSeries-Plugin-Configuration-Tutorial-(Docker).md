@@ -8,3 +8,42 @@ Docker software has been installed on some Linux server where you have access to
 
 ### File timeseries.conf
 
+Review the file. It look something like this:
+
+ADD a pic
+
+The table below describes the configuration attributes that  can be defined in the Plugin configuration file.
+
+<table>
+<tr>
+<th colspan="2"> Attribute </th> 
+<th> Description </th>
+</tr>
+<tr><td colspan="2"> url </td> <td>The URL (or actually the URL path) of the plugin (e.g. "/timeseries") </td> </tr>
+<tr><td colspan="2">timeformat </td> <td>The default time format used in the response. It can have the following values: "iso" (YYYYMMDDTHHMISS), "timestamp" (YYYYMMDDHHMI), "sql" (YYYY-MM-DD HH:MI:SS), "xml" (YYYY-MM-DDTHH:MI:SS) </td></tr>
+<tr><td colspan="2"> language </td> <td>The default language used in the response (e.g. "fi", "sv", "en") </td></tr>
+<tr><td colspan="2"> locale </td> <td> The default locale value (e.g. "fi_FI") </td></tr>
+<tr><td colspan="2"> observation_disabled </td> <td> This attribute can be used to enable/disable the usage of the Observation-engine. It can have the values "true" or "false" </td></tr>
+<tr><td colspan="2"> maxdistance</td> <td> The default maximum distance value for point forecasts </td></tr>
+<tr><td rowspan="3">cache </td> <td>  memory_bytes </td> <td> The maximum size of the memory cache (in bytes)</td></tr>
+<tr><td> filesystem_bytes </td><td>The maximum size of the file cache (in bytes)</td></tr>
+<tr><td> timeseries_size </td><td>The number of timeseries requests that are cached internally</td></tr>
+<tr><td rowspan="3">wxml </td> <td>  timestring</td> <td> The default time format used with the WXMLformat (e.g. "%Y-%b-%dT%H:%M:%S")</td></tr>
+<tr><td> version</td><td>The default WXML version (e.g. "2.00")</td></tr>
+<tr><td> schema</td><td>The default XSD-schema used with the WXML response </td></tr>
+<tr><td> xml </td> <td> tag </td> <td>The default tag name used in the XML response</td></tr>
+<tr><td> precision </td> <td> enabled </td> <td>A list of precision names that can be used with the "precision" parameter when requesting the data. Typically the following precision names are defined:  "normal", "double", and "full". 
+In addition to this, the meaning of these attributes are also defined on the parameter level later in this configuration file. In other words, the "normal" precision for the parameter X might be 2 decimals while the "normal" precision for the parameter Z might be 5 decimals. All the precision attributes are  defined in the configuration file</td></tr>
+<tr><td rowspan="9">postgis </td> <td>host</td> <td>The hostname of the PostGIS database. </td></tr>
+<tr><td> port </td><td>The TCP port number used by the PostGIS database.</td></tr>
+<tr><td>database</td><td>The name of the PostGIS database.</td></tr>
+<tr><td> username</td><td>The username for the PostGIS database.</td></tr>
+<tr><td>database</td><td>The name of the PostGIS database.</td></tr>
+<tr><td> password </td><td>The password for the PostGIS database.</td></tr>
+<tr><td>client encoding </td><td>The character encoding used by the PostGIS  client ("UTF8", etc.)</td></tr>
+<tr><td> config_items</td><td>A list of config item names and the configuration information points to the actual table fields.</td></tr>
+<tr><td> disable</td><td>Set to true to disable PostGIS shapes. Alternatively one can leave out the entire postgis section.</td></tr>
+<tr><td rowspan="3">&lt;config_item_name&gt;</td> <td>schema</td> <td>The PostGIS schema name. </td></tr>
+<tr><td> table </td><td>he PostGIS table name.</td></tr>
+<tr><td>field</td><td>The PostGIS column name.</td></tr>
+</table>
