@@ -10,7 +10,7 @@ Docker software has been installed on some Linux server where you have access to
 
 Review the file. It look something like this:
 
-ADD a pic
+![](https://github.com/skaija/susan-testing/blob/master/TimeSeriesConf.PNG)
 
 The table below describes the configuration attributes that  can be defined in the Plugin configuration file.
 
