@@ -68,4 +68,4 @@ plugins:
 };
 ```
 
-3. You can add or remove engines and plugins if needed.
+4. You can add or remove engines and plugins if needed.
