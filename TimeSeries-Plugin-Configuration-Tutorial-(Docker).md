@@ -8,7 +8,7 @@ Docker software has been installed on some Linux server where you have access to
 
 ### File timeseries.conf
 
-Review the file: $ less timeseries.conf 
+1. Review the file: $ less timeseries.conf 
 
 It will look something like this:
 
@@ -49,3 +49,11 @@ In addition to this, the meaning of these attributes are also defined on the par
 <tr><td> table </td><td>he PostGIS table name.</td></tr>
 <tr><td>field</td><td>The PostGIS column name.</td></tr>
 </table>
+
+2. Make any changes needed
+
+3. Test the plugin. The URL of the HTTP request contains the parameters that have to be delivered to the TimeSeries plugin. For example, the following request fetches the temperature forecasted for the city of Helsinki:
+
+http://hostname:8080/timeseries?format=debug&place=Helsinki&param=name,time,temperature
+
+Note! replace hostname with your host machine name, by localhost or by host-ip. This depends on where you have the container you are using.
