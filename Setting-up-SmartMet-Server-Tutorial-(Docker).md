@@ -16,6 +16,7 @@ Docker software has been installed on some Linux server where you have access to
 
 Plugin and engine specific configuration tutorials can be found under the Plugin wiki page in question.
 
+
 3. There are two ways to create the docker image
 
 a. You can build a fresh image by using **docker build** command. The command below will create a fresh image from a dockerfile.
