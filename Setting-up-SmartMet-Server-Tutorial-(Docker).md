@@ -72,4 +72,7 @@ https://github.com/fmidev/smartmet-qdtools/wiki/gribtoqd
 
 This is needed when data is imported from external sources to SmartMet-system.
 
+**Configuration**
+
+Review SmartMet Configuration Tutorial (Docker) for configuring the main configuration file smartmet.conf.
 Plugin and engine specific configuration tutorials can be found under the Plugin wiki page in question.
