@@ -55,7 +55,7 @@ In addition to this, the meaning of these attributes are also defined on the par
 2. Make any changes needed
 
 3. Test the plugin. The URL of the HTTP request contains parameters that have to be delivered to the TimeSeries plugin. For example, the following request fetches the temperature forecasted for the city of Helsinki:
-
+```
 http://hostname:8080/timeseries?format=debug&place=Helsinki&param=name,time,temperature
-
+```
 Note! Replace hostname with your host machine name, by localhost or by host-ip. This depends on the machine that you are using (Cloud server/Native Linux/Mac or Windows).
