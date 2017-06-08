@@ -58,4 +58,4 @@ In addition to this, the meaning of these attributes are also defined on the par
 
 http://hostname:8080/timeseries?format=debug&place=Helsinki&param=name,time,temperature
 
-Note! replace hostname with your host machine name, by localhost or by host-ip. This depends on the operating system of the machine where you have the container running (Cloud server / Native Linux / Mac or Windows) .
+Note! replace hostname with your host machine name, by localhost or by host-ip. This depends on the machine where you have the container running (Cloud server / Native Linux / Mac or Windows) .
