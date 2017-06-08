@@ -14,7 +14,10 @@ The purpose of the main configuration file "smartmet.conf " is to define which p
 
 But inside Docker they show up under /etc/smartmet.
 
-1.	Check what engines and plugins you have: $ less smartmet.conf
+1.	Check what engines and plugins you have: 
+```
+$ less smartmet.conf
+```
 2.	Find attribute engines. List of engines included will look something like this:
 
 ```
