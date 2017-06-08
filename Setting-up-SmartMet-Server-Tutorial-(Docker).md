@@ -14,6 +14,7 @@ Docker software has been installed on some Linux server where you have access to
 
 ![](https://github.com/skaija/susan-testing/blob/master/Smartmet%20public.PNG)
 
+Plugin and engine specific configuration tutorials can be found under the Plugin wiki page in question.
 
 3. There are two ways to create the docker image
 
