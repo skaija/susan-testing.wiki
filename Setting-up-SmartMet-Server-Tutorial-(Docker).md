@@ -71,3 +71,5 @@ b. Change data to querydata using the instructions you can find from:
 https://github.com/fmidev/smartmet-qdtools/wiki/gribtoqd
 
 This is needed when data is imported from external sources to SmartMet-system.
+
+Plugin and engine specific configuration tutorials can be found under the Plugin wiki page in question.
