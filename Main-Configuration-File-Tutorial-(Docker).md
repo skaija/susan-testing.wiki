@@ -8,7 +8,7 @@ Docker software has been installed on some Linux server where you have access to
 
 ### File smartmet.conf
 
-The purpose of the main configuration file "smartmet.conf " is to define which plugins and engines are to be loaded when the server starts. It also defines the configuration files these plugins and engines are using. If you followed the “SmartMet Server Tutorial (Docker)” you have your configuration folders and files in the host machine at:
+The purpose of the main configuration file "smartmet.conf " is to define which plugins and engines are to be loaded when the server starts. It also defines the name and path of the configuration files these plugins and engines are using. If you followed the “SmartMet Server Tutorial (Docker)” you have your configuration folders and files in the host machine at:
 
  /$HOME/dcoker-smartmetserver/smartmetconf
 
@@ -68,6 +68,6 @@ plugins:
 };
 ```
 
-4. You can add or remove engines and plugins if needed.
+4. You can enable/disable or add/remove engines and plugins if needed.
 
 Plugin and engine specific configuration tutorials can be found under the Plugin/Engine wiki page in question.
