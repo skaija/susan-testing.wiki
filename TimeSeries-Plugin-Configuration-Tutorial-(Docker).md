@@ -1,6 +1,6 @@
 # Tutorial
 
-This tutorial explains how to configure the docker version of the TimeSeries plugin.
+This tutorial explains how to configure the TimeSeries plugin when using Docker.
 
 ## Prereqs
 
@@ -8,8 +8,10 @@ Docker software has been installed on some Linux server where you have access to
 
 ### File timeseries.conf
 
-1. Review the file: $ less timeseries.conf 
-
+1. Review the configuration file: 
+```
+$ less timeseries.conf 
+```
 It will look something like this:
 
 ![](https://github.com/skaija/susan-testing/blob/master/TimeSeriesConf.PNG)
@@ -52,8 +54,8 @@ In addition to this, the meaning of these attributes are also defined on the par
 
 2. Make any changes needed
 
-3. Test the plugin. The URL of the HTTP request contains the parameters that have to be delivered to the TimeSeries plugin. For example, the following request fetches the temperature forecasted for the city of Helsinki:
+3. Test the plugin. The URL of the HTTP request contains parameters that have to be delivered to the TimeSeries plugin. For example, the following request fetches the temperature forecasted for the city of Helsinki:
 
 http://hostname:8080/timeseries?format=debug&place=Helsinki&param=name,time,temperature
 
-Note! replace hostname with your host machine name, by localhost or by host-ip. This depends on where you have the container you are using.
+Note! replace hostname with your host machine name, by localhost or by host-ip. This depends on the operating system of the machine where you have the container running (Cloud server / Native Linux / Mac or Windows) .
