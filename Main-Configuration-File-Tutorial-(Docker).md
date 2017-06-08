@@ -1,6 +1,6 @@
 # Tutorial
 
-This tutorial explains how to configure the docker version of the SmartMet Server.
+This tutorial explains how to configure the main configuration file of the SmartMet Server when using Docker.
 
 ## Prereqs
 
@@ -69,3 +69,5 @@ plugins:
 ```
 
 4. You can add or remove engines and plugins if needed.
+
+Plugin and engine specific configuration tutorials can be found under the Plugin wiki page in question.
