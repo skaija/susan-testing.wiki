@@ -19,9 +19,9 @@ Plugin and engine specific configuration tutorials can be found under the Plugin
 
 3. There are two ways to create the docker image
 
-a. You can build a fresh image by using **docker build** command. The command below will create a fresh image from a dockerfile.
+a. You can build a fresh image by using **docker build** command. The command below will create a fresh image from a dockerfile that is located on your local filesystem.
 ```
-$ docker build --no-cache -t fmidev/smartmetserver
+$ docker build --no-cache -t fmidev/smartmetserver .
 ```
 b. Or you can get the existing image of fmidev/smartmetserver by using command: 
 ```
