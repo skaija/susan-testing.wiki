@@ -67,9 +67,9 @@ $ docker run -d --restart=always --name smartmetserver -v /smartmet/data:/smartm
 6. Test your container in browser with examples below. 
 
 a. Query below should return the broadcast cluster status information at the frontend.
- 
+``` 
 http://hostname:8080/admin?what=clusterinfo
-
+```
 <pre><code>
 <b>Broadcast Cluster Information </b>
 This server is a FRONTEND 
@@ -84,9 +84,9 @@ This server is a FRONTEND
 </code></pre>
 
 b. QEngine maintains QueryData in memory. Query below can be used to obtain the information about the currently loaded QueryData:
-
+```
 http://hostname:8080/admin?what=qengine
-
+```
 Add pic
 
 Note: Replace hostname with your host machine name, by localhost or by host-ip. This depends on where you have the container you are using.
@@ -94,13 +94,13 @@ Note: Replace hostname with your host machine name, by localhost or by host-ip. 
 **Additional steps:**
 
 a. You can get data from external sources using the script you can find from:
-
+```
 https://github.com/fmidev/opendata-resources/tree/master/examples/fmiopendata-client/python
-
+```
 b. Change data to querydata using the instructions you can find from:
-
+```
 https://github.com/fmidev/smartmet-qdtools/wiki/gribtoqd
-
+```
 This is needed when data is imported from external sources to SmartMet-system.
 
 **Configuration**
