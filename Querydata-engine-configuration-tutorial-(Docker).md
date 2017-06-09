@@ -6,7 +6,7 @@ This tutorial explains how to configure the querydata engine (QEngine) of the Sm
 
 Docker software has been installed on some Linux server where you have access to already and the smartmerserver docker container is up and running.
 
-### File smartmet.conf
+### File querydata.conf
 
 The purpose of the querydata configuration file "querydata.conf" is to define access to the grid data.
 
