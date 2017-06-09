@@ -8,7 +8,7 @@ Note: Replace hostname with your host machine name, by localhost or by host-ip. 
 
 1. Review file querydata.conf
 ```
-less querydata.conf
+$ less querydata.conf
 ```
 You will see something like this:
 ```
@@ -62,13 +62,14 @@ hirlam-knmi_europe_surface:
 {
         alias                   = "hirlam-knmi";
         directory               = "/smartmet/data/hirlam-knmi/surface";
-.... etc....
+
+etc...
 ```
 
 2. Make sure that the directory paths defined match to what is inside the container. To verify the same in the container you can use:
 ```
-docker exec -i -t 4a70fe43ae90 /bin/bash
+$ docker exec -i -t contaner_id /bin/bash
 ```
-Check the folder paths are the same. If not modify the querydata.conf to match the container directory structure.
+Check if the directory paths of each producer are the same. If not modify the querydata.conf to match the container directory structure.
 
 3. Retest the issue
