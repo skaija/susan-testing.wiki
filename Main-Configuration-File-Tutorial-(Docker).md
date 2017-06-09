@@ -14,11 +14,46 @@ The purpose of the main configuration file "smartmet.conf " is to define which p
 
 But inside Docker they show up under /etc/smartmet.
 
-1.	Check what engines and plugins you have: 
+1.	Review the file
 ```
 $ less smartmet.conf
 ```
-2.	Find attribute engines. List of engines included will look something like this:
+You will see something like this:
+```
+// Options
+
+accesslogdir = "/var/log/smartmet/";
+
+port            = 80;
+
+slowpool:
+{
+  maxthreads = 15;
+  maxrequeuesize = 1000;
+};
+
+fastpool:
+{
+  maxthreads = 15;
+  maxrequeuesize = 1000;
+};
+
+
+lazylinking = true;
+
+defaultlogging = true;
+
+debug           = true;
+verbose         = true;
+
+engines:
+{
+        sputnik:
+        {
+                configfile      = "/etc/smartmet/engines/sputnik.conf";
+        };
+```
+2.	Find attribute engines to verify what engines are included. List of engines included will look something like this:
 
 ```
 engines:
@@ -47,7 +82,7 @@ engines:
         };
 };
 ```
-3.	Find attribute plugins. List of plugins included will look something like this:
+3.	Find attribute plugins to verify what plugins are included. List of plugins included will look something like this:
 
 ```
 plugins:
