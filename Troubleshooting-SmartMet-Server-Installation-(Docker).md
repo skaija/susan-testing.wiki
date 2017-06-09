@@ -66,10 +66,10 @@ hirlam-knmi_europe_surface:
 etc...
 ```
 
-2. Make sure that the directory paths defined match to what is inside the container. To verify the same in the container you can use:
+2. Go inside the container. 
 ```
 $ docker exec -i -t contaner_id /bin/bash
 ```
-Check if the directory paths of each producer are the same. If not modify the querydata.conf to match the container directory structure.
+3. Check if the directory paths of each producer in the container are the same as in the configuration file. If they are not the same modify the querydata.conf on your host machine to match the container directory structure.
 
-3. Retest the issue
+4. Retest the issue
