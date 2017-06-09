@@ -1,6 +1,6 @@
 # Tutorial
 
-This tutorial explains how to configure the main configuration file of the SmartMet Server when using Docker.
+This tutorial explains how to configure the main configuration file "smartmet.conf" of the SmartMet Server when using Docker.
 
 ## Prereqs
 
@@ -71,6 +71,6 @@ plugins:
 };
 ```
 
-4. You can enable/disable or add/remove engines and plugins if needed.
+4. Use Nano or some other editor to enable/disable or add/remove engines and plugins if needed.
 
 Plugin and engine specific configuration tutorials can be found under the Plugin/Engine wiki page in question.
