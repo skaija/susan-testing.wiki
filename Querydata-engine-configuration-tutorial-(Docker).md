@@ -77,4 +77,4 @@ hirlam-knmi_europe_surface:
 };
 
 ```
-2. Use Nano or some other editor to enable/disable or add/remove engines and plugins if needed.
+2. Use Nano or some other editor to enable more producers or to fix directory paths if needed.
