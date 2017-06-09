@@ -53,7 +53,7 @@ engines:
                 configfile      = "/etc/smartmet/engines/sputnik.conf";
         };
 ```
-2.	Find attribute engines to verify what engines are included. List of engines included will look something like this:
+2.	Find attribute engines to verify what engines are included. List of engines will look something like this:
 
 ```
 engines:
@@ -82,7 +82,7 @@ engines:
         };
 };
 ```
-3.	Find attribute plugins to verify what plugins are included. List of plugins included will look something like this:
+3.	Find attribute plugins to verify what plugins are included. List of plugins will look something like this:
 
 ```
 plugins:
