@@ -1,6 +1,6 @@
 # Queryengine does not work
 
-When trying to test the container, the query below does not return anything but gives no error message either:
+When trying to test the container, the query below does not return anything and gives no error message either:
 ```
 http://hostname:8080/admin?what=qengine
 ```
@@ -10,8 +10,29 @@ Note: Replace hostname with your host machine name, by localhost or by host-ip. 
 ```
 less querydata.conf
 ```
-2. Make sure to have the **hirlam_europe_surface** directory path defined as below:
+You will see something like this:
 ```
+verbose = true;
+
+# Note: order is significant
+producers =
+[
+        "hirlam_europe_surface"
+#        "hirlam-knmi_europe_surface",
+#       "icon_world_surface",
+#       "icon_world_pressure",
+#       "gfs_world_surface",
+#       "gfs_world_pressure",
+#       "gem_world_surface",
+#       "gem_world_pressure",
+#       "gensavg_world_surface",
+#       "gensctrl_world_surface",
+#       "hbm-fmi"
+];
+
+// types: grid, points
+// leveltypes: surface, pressure, model
+
 hirlam_europe_surface:
 {
         alias                   = "hirlam";
@@ -24,5 +45,30 @@ hirlam_europe_surface:
         number_to_keep          = 4;
         multifile               = true;
 };
+
+hirlam_europe_pressure:
+{
+        alias                   = "hirlam_pressure";
+        directory               = "/smartmet/data/hirlam/pressure";
+        pattern                 = ".*_hirlam_europe_pressure\.sqd$";
+        forecast                = true;
+        type                    = "grid";
+        leveltype               = "pressure";
+        refresh_interval_secs   = 60;
+        number_to_keep          = 2;
+};
+
+hirlam-knmi_europe_surface:
+{
+        alias                   = "hirlam-knmi";
+        directory               = "/smartmet/data/hirlam-knmi/surface";
+.... etc....
 ```
+
+2. Make sure that the directory paths defined match to what is inside the container. To verify the same in the container you can use:
+```
+docker exec -i -t 4a70fe43ae90 /bin/bash
+```
+Check the folder paths are the same. If not modify the querydata.conf to match the container directory structure.
+
 3. Retest the issue
