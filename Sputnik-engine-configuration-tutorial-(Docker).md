@@ -56,7 +56,9 @@ comment = "Brainstorm server in myhost";
 ### Frontend parameters
 
 * backendUdpListeners
-
+```
+backendUdpListeners = ["192.168.122.255:31337","192.168.122.135:31338","192.168.122.135:31339"];
+```
 ### Backend parameters
 
 * hostname 
@@ -65,3 +67,11 @@ comment = "Brainstorm server in myhost";
 * udpListenerAddress
 * udpListenerPort
 * comment
+```
+hostname = "localhost";
+httpAddress = "192.168.122.135";
+httpPort = 8090;
+udpListenerAddress = "192.168.122.255";
+udpListenerPort = 31337;
+comment = "SmartMet server in myhost";
+```
