@@ -12,7 +12,8 @@ The purpose of the querydata configuration file "querydata.conf" is to define ac
 
 If you followed the “SmartMet Server Tutorial (Docker)” you have your configuration folders and files in the host machine at /$HOME/docker-smartmetserver/smartmetconf but inside Docker they show up under /etc/smartmet. 
 
-1. Review the file with less command for example:
+1. Go to the correct directory and enter command below to review the file:
+
 ```
 $ less querydata.conf
 ```
@@ -64,17 +65,25 @@ hirlam_europe_pressure:
         number_to_keep          = 2;
 };
 
-hirlam-knmi_europe_surface:
-{
-        alias                   = "hirlam-knmi";
-        directory               = "/smartmet/data/hirlam-knmi/surface";
-        pattern                 = ".*_hirlam-knmi_europe_surface\.sqd$";
-        forecast                = true;
-        type                    = "grid";
-        leveltype               = "surface";
-        refresh_interval_secs   = 60;
-        number_to_keep          = 2;
-};
+etc...
 
 ```
 2. Use Nano or some other editor to enable more producers or to fix directory paths if needed.
+
+3. You can also give value for maxthreads that is used to define how many threads the engine can use simultaneously for loading querydata files. By limiting the number of threads, CPU time is given for the other engines too when starting. This is useful because there are thousands of downloadable querydata. 
+
+```
+maxthreads = n;
+```
+4. Configuring synchronization is useful if there are many backends. It defines settings querydata-engines use to keep their content in sync with others.
+
+```
+//Synchronization configuration (optional)
+synchro:
+{
+  port
+= 31338;
+#   hostname
+= "fmi-open-data"; //Removed this so unique hostnames will be generated
+};
+```
