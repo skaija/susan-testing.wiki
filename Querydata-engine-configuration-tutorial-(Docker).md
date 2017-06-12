@@ -75,7 +75,7 @@ etc...
 ```
 maxthreads = n;
 ```
-4. Configuring synchronization is useful if there are many backends. It defines settings querydata-engines use to keep their content in sync with others.
+4. Configuring synchronization (optional) is useful if there are many backends. It defines settings querydata-engines use to keep their content in sync with others.
 
 ```
 //Synchronization configuration (optional)
