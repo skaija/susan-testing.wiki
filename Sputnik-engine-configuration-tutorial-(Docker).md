@@ -53,12 +53,12 @@ comment = "Brainstorm server in myhost";
 ```
 2. Use Nano or some other editor to define:
 
-Frontend parameters
-===================
+### Frontend parameters
+
 * backendUdpListeners
 
-Backend parameters
-==================
+### Backend parameters
+
 * hostname 
 * httpAddress
 * httpPort
