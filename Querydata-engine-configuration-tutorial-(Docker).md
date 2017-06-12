@@ -68,13 +68,14 @@ hirlam_europe_pressure:
 etc...
 
 ```
-2. Use Nano or some other editor to enable more producers or to fix directory paths if needed. Details of the producer can have values like below:
+2. Use Nano or some other editor to enable more producers or to fix directory paths if needed. 
+Some details and possible values of the producer:
 
 ```
 // types: grid, points
 // leveltypes: surface, pressure, model
 // number_to_keep: Number of files to keep for a producer 
-// refresh_interval: Refresh interval for a producer
+// refresh_interval_secs: Refresh interval for a producer in seconds
 ```
 
 3. You can also give value for maxthreads that is used to define how many threads the engine can use simultaneously for loading querydata files. By limiting the number of threads, CPU time is given for the other engines too when starting. This is useful because there are thousands of downloadable querydata. 
