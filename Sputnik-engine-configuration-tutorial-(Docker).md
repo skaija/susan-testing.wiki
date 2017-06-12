@@ -6,9 +6,9 @@ This tutorial explains how to configure the sputnik engine of the SmartMet Serve
 
 Docker software has been installed on some Linux server where you have access to already and the smartmerserver docker container is up and running.
 
-### File querydata.conf
+### File sputnik.conf
 
-The purpose of the configuration file "sputnik.conf" is to ????
+The purpose of the configuration file "sputnik.conf" is to define the frontend and backend parameters. Frontend parameters is the list of IP addresses and UDP ports that the backend servers are listening to. Backend parameters are defined so that they are listening one of these addresses, i.e., when the frontend sends a service request to a broadcast address then the same broadcast address should be configured in the backend as "udpListenerAddress" and "udpListenerPort".
 
 If you followed the “SmartMet Server Tutorial (Docker)” you have your configuration folders and files in the host machine at /$HOME/docker-smartmetserver/smartmetconf but inside Docker they show up under /etc/smartmet. 
 
@@ -51,4 +51,12 @@ udpListenerAddress = "192.168.122.255";
 udpListenerPort = 31337;
 comment = "Brainstorm server in myhost";
 ```
-2. Use Nano or some other editor to ????
+2. Use Nano or some other editor to define:
+
+backendUdpListeners
+hostname 
+httpAddress
+httpPort
+udpListenerAddress
+udpListenerPort
+comment
