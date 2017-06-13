@@ -2,6 +2,7 @@ Table of Contents
 =================
   * [Table of Contents](#table-of-contents)
   * [Querydata engine does not work](#Querydata-engine-does-not-work)
+  * [customizing HTTP/HTTPS proxy settings](#customizing-HTTP/HTTPS-proxy-settings)
 
 # Querydata engine does not work
 
@@ -78,3 +79,5 @@ $ docker exec -i -t contaner_id /bin/bash
 3. Check if the directory paths of each producer in the container are the same as in the configuration file. If they are not the same modify the querydata.conf on your host machine to match the container directory structure.
 
 4. Retest the issue
+
+# customizing HTTP/HTTPS proxy settings
