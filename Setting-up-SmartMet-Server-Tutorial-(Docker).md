@@ -66,8 +66,8 @@ $ docker images
 * Makes the container to run in the background (-d)
 * Gets it restarted always regardless of the exit status
 * Uses folder /smartmet/data inside the container for data
-* Uses folder $HOME/docker-smartmetserver/smartmetconf:/etc/smartmet for configuration files
-(files were retrieved in step 5 already)
+* Uses folder $HOME/docker-smartmetserver/smartmetconf for configuration files
+(files were retrieved in step 3)
 * Binds port 80 of the container to port 8080 on the host machine.
 ```
 $ docker run -d --restart=always --name smartmetserver -v /smartmet/data:/smartmet/data -v $HOME/docker-smartmetserver/smartmetconf:/etc/smartmet -p 8080:80 fmidev/smartmetserver
