@@ -45,7 +45,7 @@ $ git clone https://github.com/fmidev/docker-smartmetserver.git
 ```
 Having configuration files on your host machine is useful in case you will need to remove the container and recreate it with new parameters for some reason later (existing container cannot be changed). That way you will not loose the configuration done already even if the container is removed.
 
-NOTE: Using git clone above will create default folder structures like below for configuration files:
+**Note:** Using git clone above will create default folder structures like below for configuration files:
 
 **Configuration files:**
 ```
@@ -97,7 +97,7 @@ http://hostname:8080/admin?what=qengine
 ```
 Add pic
 
-Note: Replace hostname with your host machine name, by localhost or by host-ip. This depends on where you have the container you are using.
+**Note:** Replace hostname with your host machine name, by localhost or by host-ip. This depends on where you have the container you are using.
 
 **Additional steps:**
 
