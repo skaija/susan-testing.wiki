@@ -80,4 +80,8 @@ $ docker exec -i -t contaner_id /bin/bash
 
 4. Retest the issue
 
-# Customizing HTTP/HTTPS proxy settings
+# Customizing proxy settings
+
+1. Review steps defined at **docker docs** under "Control and configure Docker with systemd / HTTP/HTTPS proxy":
+
+https://docs.docker.com/engine/admin/systemd/
