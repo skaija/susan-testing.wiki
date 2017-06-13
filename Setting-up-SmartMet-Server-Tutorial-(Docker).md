@@ -47,13 +47,13 @@ Having configuration files on your host machine is useful in case you will need 
 
 NOTE: Using git clone above will create default folder structures like below for configuration files and data:
 
-Configuration files:
+**Configuration files:**
 ```
 /$HOME/docker-smartmetserver/smartmetconf
 /$HOME/docker-smartmetserver/smartmetconf/engines
 /$HOME/docker-smartmetserver/smartmetconf/plugins
 ```
-Data:
+**Data:**
 ```
 /$HOME/data
 ```
