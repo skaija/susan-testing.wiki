@@ -45,6 +45,18 @@ $ git clone https://github.com/fmidev/docker-smartmetserver.git
 ```
 Having configuration files on your host machine is useful in case you will need to remove the container and recreate it with new parameters for some reason later (existing container cannot be changed). That way you will not loose the configuration done already even if the container is removed.
 
+NOTE: Using git clone above will create default folder structures like below for configuration files and data:
+
+Configuration files:
+```
+/$HOME/docker-smartmetserver/smartmetconf
+/$HOME/docker-smartmetserver/smartmetconf/engines
+/$HOME/docker-smartmetserver/smartmetconf/plugins
+```
+Data:
+```
+/$HOME/data
+```
 4. Verify the fmidev/smartmetserver image is there by command **docker images**
 ```
 $ docker images
