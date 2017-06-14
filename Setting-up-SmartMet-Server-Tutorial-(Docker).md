@@ -13,17 +13,19 @@ Docker software has been installed on some Linux server where you have access to
 
 ![](https://github.com/fmidev/smartmet-plugin-wms/wiki/images/Smartmet-public.png)
 
-3. Load configuration files to your host machine. That is useful in case you will need to remove the container and recreate it with new parameters for some reason later (existing container cannot be changed). That way you will not loose the configuration done already even if the container is removed.
+3. Load configuration files to your host machine. 
 
-a. Go to the configuration repository in github to get the configuration files:
+That is useful in case you will need to remove the container and recreate it with new parameters for some reason later (existing container cannot be changed). That way you will not loose the configuration done already even if the container is removed.
+
+  a. Go to the configuration repository in github to get the configuration files:
 
 ```
 https://github.com/fmidev/docker-smartmetserver.git
 ```
 
-b. Click the **Clone or Download** button
+  b. Click the **Clone or Download** button
 
-c. Select **Download ZIP** and save the file
+  c. Select **Download ZIP** and save the file
 
 **Note:** Another way to get the files is using:
 
@@ -78,7 +80,7 @@ $ docker run -d --restart=always --name smartmetserver -v $HOME/smartmet-data:/s
 ```
 7. Test your container in browser with examples below. 
 
-a. Query below should return the broadcast cluster status information at the frontend.
+  a. Query below should return the broadcast cluster status information at the frontend.
 ``` 
 http://hostname:8080/admin?what=clusterinfo
 ```
@@ -95,7 +97,7 @@ This server is a FRONTEND
 * URI's of different services and plugins
 </code></pre>
 
-b. QEngine maintains QueryData in memory. Query below can be used to obtain the information about the currently loaded QueryData:
+  b. QEngine maintains QueryData in memory. Query below can be used to obtain the information about the currently loaded QueryData:
 ```
 http://hostname:8080/admin?what=qengine
 ```
@@ -105,11 +107,11 @@ http://hostname:8080/admin?what=qengine
 
 **Additional steps:**
 
-a. You can get data from external sources using the script you can find from:
+  a. You can get data from external sources using the script you can find from:
 ```
 https://github.com/fmidev/opendata-resources/tree/master/examples/fmiopendata-client/python
 ```
-b. Change data to querydata using the instructions you can find from:
+  b. Change data to querydata using the instructions you can find from:
 ```
 https://github.com/fmidev/smartmet-qdtools/wiki/gribtoqd
 ```
