@@ -68,7 +68,7 @@ hirlam_europe_pressure:
 etc...
 
 ```
-2. Use Nano or some other editor to enable more producers or to fix directory paths if needed. 
+2. Use Nano or some other editor to enable more **producers** or to fix directory paths if needed. 
 
 Some details and possible values of the producer:
 
@@ -79,12 +79,12 @@ Some details and possible values of the producer:
 //  refresh_interval_secs: Refresh interval for a producer in seconds
 ```
 
-3. You can also give value for maxthreads that is used to define how many threads the engine can use simultaneously for loading querydata files. By limiting the number of threads, CPU time is given for the other engines too when starting. This is useful because there are thousands of downloadable querydata. 
+3. You can also give value for **maxthreads** that is used to define how many threads the engine can use simultaneously for loading querydata files. By limiting the number of threads, CPU time is given for the other engines too when starting. This is useful because there are thousands of downloadable querydata. 
 
 ```
 maxthreads = n;
 ```
-4. Configuring synchronization (optional) is useful if there are many backends. It defines settings querydata-engines use to keep their content in sync with others.
+4. Configuring **synchronization (optional)** is useful if there are many backends. It defines settings querydata-engines use to keep their content in sync with others.
 
 ```
 //Synchronization configuration (optional)
