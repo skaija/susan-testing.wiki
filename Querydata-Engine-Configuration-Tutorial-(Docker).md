@@ -10,7 +10,7 @@ Docker software has been installed on some Linux server where you have access to
 
 The purpose of the querydata configuration file "querydata.conf" is to define access to the grid data.
 
-If you followed the “SmartMet Server Tutorial (Docker)” you have your configuration folders and files in the host machine at /$HOME/docker-smartmetserver/smartmetconf but inside Docker they show up under /etc/smartmet. 
+If you followed the “SmartMet Server Tutorial (Docker)” you have your configuration folders and files in the host machine at $HOME/docker-smartmetserver/smartmetconf but inside Docker they show up under /etc/smartmet. 
 
 1. Go to the correct directory and enter command below to review the file:
 
