@@ -10,7 +10,7 @@ Docker software has been installed on some Linux server where you have access to
 
 The purpose of the file "timeseries.conf" is to define parameters need so that the TimeSeries plugin can fetch the meteorological time series information over the Web using the HTTP protocol for a specific time or time interval chosen by the user. HTTP request contains the parameters needed to obtain the information in response to a query. It contains parameters needed for processing the result and formatting the output.
 
-If you followed the “SmartMet Server Tutorial (Docker)” you have your configuration folders and files in the host machine at /$HOME/docker-smartmetserver/smartmetconf but inside Docker they show up under /etc/smartmet. 
+If you followed the “SmartMet Server Tutorial (Docker)” you have your configuration folders and files in the host machine at $HOME/docker-smartmetserver/smartmetconf but inside Docker they show up under /etc/smartmet. 
 
 1. Go to the correct directory and enter command below to review the file:
 ```
