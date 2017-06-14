@@ -49,9 +49,9 @@ Having configuration files on your host machine is useful in case you will need 
 
 **Configuration files:**
 ```
-/$HOME/docker-smartmetserver/smartmetconf
-/$HOME/docker-smartmetserver/smartmetconf/engines
-/$HOME/docker-smartmetserver/smartmetconf/plugins
+$HOME/docker-smartmetserver/smartmetconf
+$HOME/docker-smartmetserver/smartmetconf/engines
+$HOME/docker-smartmetserver/smartmetconf/plugins
 ```
 4. Verify the fmidev/smartmetserver image is there by command **docker images**
 ```
