@@ -94,9 +94,7 @@ When trying to test the plugin, the query returns error messages only.
 1. Run the following request to fetch the temperature forecasted for the city of Helsinki:
 
 ```
-
-http://hostname:8080/admin?what=qengine
-
+http://hostname:8080/timeseries?format=debug&place=Helsinki&param=name,time,temperature
 ```
 
 **Note:** Replace hostname with your host machine name, by localhost or by host-ip. This depends on where you have the container you are using.
