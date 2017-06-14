@@ -31,7 +31,7 @@ c. Select **Download ZIP** and save the file
 $ git clone https://github.com/fmidev/docker-smartmetserver.git
 ```
 
-This will create default folder structures like below for configuration files:
+Git clone will create default folder structures like below for configuration files:
 ```
 $HOME/docker-smartmetserver/smartmetconf
 $HOME/docker-smartmetserver/smartmetconf/engines
