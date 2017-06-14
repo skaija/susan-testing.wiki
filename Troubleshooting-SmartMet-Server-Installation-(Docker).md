@@ -91,7 +91,7 @@ https://docs.docker.com/engine/admin/systemd/
 
 When trying to test the plugin, the query returns error messages only.
 
-1. Run the following request to fetch the temperature forecasted for the city of Helsinki:
+1. Run for example the following request to fetch the temperature forecasted for the city of Helsinki:
 
 ```
 http://hostname:8080/timeseries?format=debug&place=Helsinki&param=name,time,temperature
