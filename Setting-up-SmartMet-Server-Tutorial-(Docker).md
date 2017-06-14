@@ -32,11 +32,11 @@ $ git clone https://github.com/fmidev/docker-smartmetserver.git
 ```
 
 This will create default folder structures like below for configuration files:
-
+```
 $HOME/docker-smartmetserver/smartmetconf
 $HOME/docker-smartmetserver/smartmetconf/engines
 $HOME/docker-smartmetserver/smartmetconf/plugins
-
+```
 4. Create the docker image
 
 There are two ways to create the docker image. You can build a fresh image by using **docker build** command or you can get the existing image of fmidev/smartmetserver by using docker pull command.
