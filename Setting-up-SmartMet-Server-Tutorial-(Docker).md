@@ -99,7 +99,7 @@ b. QEngine maintains QueryData in memory. Query below can be used to obtain the 
 ```
 http://hostname:8080/admin?what=qengine
 ```
-Add pic
+![](https://github.com/fmidev/smartmet-plugin-wms/wiki/images/QengineData.PNG)
 
 **Note:** Replace hostname with your host machine name, by localhost or by host-ip. This depends on where you have the container you are using.
 
