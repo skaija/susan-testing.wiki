@@ -55,8 +55,6 @@ comment = "Brainstorm server in myhost";
 
 * backendUdpListeners
 ```
-# Example values:
-
 backendUdpListeners = ["192.168.122.255:31337","192.168.122.135:31338","192.168.122.135:31339"];
 ```
 3. Use Nano or some other editor to define backend parameters:
@@ -68,8 +66,6 @@ backendUdpListeners = ["192.168.122.255:31337","192.168.122.135:31338","192.168.
 * udpListenerPort
 * comment
 ```
-# Example values:
-
 hostname = "localhost";
 httpAddress = "192.168.122.135";
 httpPort = 8090;
