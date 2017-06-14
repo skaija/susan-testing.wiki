@@ -55,7 +55,7 @@ comment = "Brainstorm server in myhost";
 
 * backendUdpListeners
 ```
-Example values:
+# Example values:
 
 backendUdpListeners = ["192.168.122.255:31337","192.168.122.135:31338","192.168.122.135:31339"];
 ```
@@ -68,7 +68,7 @@ backendUdpListeners = ["192.168.122.255:31337","192.168.122.135:31338","192.168.
 * udpListenerPort
 * comment
 ```
-Example values:
+# Example values:
 
 hostname = "localhost";
 httpAddress = "192.168.122.135";
