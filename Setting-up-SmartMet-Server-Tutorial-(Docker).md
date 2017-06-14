@@ -11,7 +11,7 @@ Docker software has been installed on some Linux server where you have access to
 1. Go to the place where public Docker contents are: https://hub.docker.com/ to verify what is available
 2. Search for Smartmet and you will get a page like below. Select fmidev/smartmetserver.
 
-![](https://github.com/skaija/susan-testing/blob/master/Smartmet%20public.PNG)
+![](https://github.com/fmidev/smartmet-plugin-wms/wiki/images/Smartmet-public.png)
 
 3. Load configuration files to your host machine. That is useful in case you will need to remove the container and recreate it with new parameters for some reason later (existing container cannot be changed). That way you will not loose the configuration done already even if the container is removed.
 
@@ -39,7 +39,7 @@ $HOME/docker-smartmetserver/smartmetconf/plugins
 ```
 4. Create the docker image
 
-There are two ways to create the docker image. You can build a fresh image by using **docker build** command or you can get the existing image of fmidev/smartmetserver by using docker pull command.
+There are two ways to create the docker image. You can build a fresh image by using **docker build** command or you can get the existing image of fmidev/smartmetserver by using **docker pull** command.
 
 **Using the docker build command**
 
@@ -55,14 +55,13 @@ Create the image using the existing image of fmidev/smartmetserver.
 ```
 $ docker pull fmidev/smartmetserver
 ```
-
-![](https://github.com/skaija/susan-testing/blob/master/Docker%20pull.PNG)
+![](https://github.com/fmidev/smartmet-plugin-wms/wiki/images/Docker-pull.png)
 
 5. Verify the fmidev/smartmetserver image is there by command **docker images**
 ```
 $ docker images
 ```
-![](https://github.com/skaija/susan-testing/blob/master/Docker%20images.PNG)
+![](https://github.com/fmidev/smartmet-plugin-wms/wiki/images/Docker-images.png)
 
 6. Start the SmartMet server locally by running the **docker run** command. Command below will do the following:
 
