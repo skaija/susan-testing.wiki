@@ -117,5 +117,5 @@ This is needed when data is imported from external sources to SmartMet-system.
 
 **Configuration**
 
-Review **Main Configuration File Tutorial (Docker)** for configuring the main configuration file smartmet.conf.
+Review [**Main Configuration File Tutorial (Docker)** ](https://github.com/skaija/susan-testing/wiki/Main-Configuration-File-Tutorial-(Docker)) for configuring the main configuration file smartmet.conf.
 Plugin and engine specific configuration tutorials can be found under the Plugin wiki page in question.
