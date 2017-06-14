@@ -13,24 +13,44 @@ Docker software has been installed on some Linux server where you have access to
 
 ![](https://github.com/skaija/susan-testing/blob/master/Smartmet%20public.PNG)
 
-3. Create the docker image
+3. Load configuration files to your host machine. That is useful in case you will need to remove the container and recreate it with new parameters for some reason later (existing container cannot be changed). That way you will not loose the configuration done already even if the container is removed.
+
+a. Go to the configuration repository in github to get the configuration files:
+
+```
+https://github.com/fmidev/docker-smartmetserver.git
+```
+
+b. Click the **Clone or Download** button
+
+c. Select **Download ZIP** and save the file
+
+**Note:** Another way to get the files is using:
+
+```
+$ git clone https://github.com/fmidev/docker-smartmetserver.git
+```
+
+This will create default folder structures like below for configuration files:
+
+$HOME/docker-smartmetserver/smartmetconf
+$HOME/docker-smartmetserver/smartmetconf/engines
+$HOME/docker-smartmetserver/smartmetconf/plugins
+
+4. Create the docker image
 
 There are two ways to create the docker image. You can build a fresh image by using **docker build** command or you can get the existing image of fmidev/smartmetserver by using docker pull command.
 
 **Using the docker build command**
 
-a. Get the docker-smartmetserver repository that has the Dockerfile and configuration files.
-```
-$ git clone https://github.com/fmidev/docker-smartmetserver.git
-```
-b. Create a fresh image from the dockerfile that is located on your machine now.
+Create a fresh image using the dockerfile that is located on your machine.
 ```
 $ docker build --no-cache -t fmidev/smartmetserver .
 ```
 
 **Using the docker pull command**
 
-a. Get the existing image of fmidev/smartmetserver.
+Create the image using the existing image of fmidev/smartmetserver.
 
 ```
 $ docker pull fmidev/smartmetserver
@@ -38,28 +58,13 @@ $ docker pull fmidev/smartmetserver
 
 ![](https://github.com/skaija/susan-testing/blob/master/Docker%20pull.PNG)
 
-b. Get the docker-smartmetserver repository that has the configuration files.
-
-```
-$ git clone https://github.com/fmidev/docker-smartmetserver.git
-```
-Having configuration files on your host machine is useful in case you will need to remove the container and recreate it with new parameters for some reason later (existing container cannot be changed). That way you will not loose the configuration done already even if the container is removed.
-
-**Note:** Using git clone above will create default folder structures like below for configuration files:
-
-**Configuration files:**
-```
-$HOME/docker-smartmetserver/smartmetconf
-$HOME/docker-smartmetserver/smartmetconf/engines
-$HOME/docker-smartmetserver/smartmetconf/plugins
-```
-4. Verify the fmidev/smartmetserver image is there by command **docker images**
+5. Verify the fmidev/smartmetserver image is there by command **docker images**
 ```
 $ docker images
 ```
 ![](https://github.com/skaija/susan-testing/blob/master/Docker%20images.PNG)
 
-5. Start the SmartMet server locally by running the **docker run** command. Command below will do the following:
+6. Start the SmartMet server locally by running the **docker run** command. Command below will do the following:
 
 * Creates a writeable container layer (smartmetserver) over the specified image (fmidev/smartmetserver)
 * Starts the smartmetserver container
@@ -72,7 +77,7 @@ $ docker images
 ```
 $ docker run -d --restart=always --name smartmetserver -v /smartmet/data:/smartmet/data -v $HOME/docker-smartmetserver/smartmetconf:/etc/smartmet -p 8080:80 fmidev/smartmetserver
 ```
-6. Test your container in browser with examples below. 
+7. Test your container in browser with examples below. 
 
 a. Query below should return the broadcast cluster status information at the frontend.
 ``` 
