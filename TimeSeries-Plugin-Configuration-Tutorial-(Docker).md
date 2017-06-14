@@ -12,11 +12,11 @@ The purpose of the file "timieseries.conf" is to
 
 If you followed the “SmartMet Server Tutorial (Docker)” you have your configuration folders and files in the host machine at /$HOME/docker-smartmetserver/smartmetconf but inside Docker they show up under /etc/smartmet. 
 
-1. Review the configuration file: 
+1. Go to the correct directory and enter command below to review the file:
 ```
 $ less timeseries.conf 
 ```
-It will look something like this:
+You will see something like this:
 
 ![](https://github.com/skaija/susan-testing/blob/master/TimeSeriesConf.PNG)
 
