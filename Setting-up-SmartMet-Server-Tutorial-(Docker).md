@@ -8,7 +8,10 @@ Docker software has been installed on some Linux server where you have access to
 
 ## Getting Docker version of the SmartMet Server
 
-1. Go to the place where public Docker contents are: https://hub.docker.com/ to verify what is available
+1. Go to the place where public Docker contents are to verify what is available:
+```
+https://hub.docker.com/ 
+```
 2. Search for Smartmet and you will get a page like below. Select fmidev/smartmetserver.
 
 ![](https://github.com/fmidev/smartmet-plugin-wms/wiki/images/Smartmet-public.png)
@@ -33,7 +36,7 @@ https://github.com/fmidev/docker-smartmetserver.git
 $ git clone https://github.com/fmidev/docker-smartmetserver.git
 ```
 
-Git clone will create default folder structures like below for configuration files:
+Git clone will create default folder structures like below for the configuration files:
 ```
 $HOME/docker-smartmetserver/smartmetconf
 $HOME/docker-smartmetserver/smartmetconf/engines
