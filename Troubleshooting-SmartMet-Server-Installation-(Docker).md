@@ -102,7 +102,7 @@ http://hostname:8080/timeseries?format=debug&place=Helsinki&param=name,time,temp
 It returns errors like below:
 
 ```
-2017-Jun-14 06:21:21
+### **2017-Jun-14 06:21:21**
 
 Request processing exception!
 
