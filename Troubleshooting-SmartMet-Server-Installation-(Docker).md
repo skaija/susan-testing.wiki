@@ -3,7 +3,7 @@ Table of Contents
   * [Table of Contents](#table-of-contents)
   * [Querydata engine does not work](#querydata-engine-does-not-work)
   * [Customizing proxy settings](#customizing-proxy-settings)
-  * [TimeSeries Plugin does not work](#timeSeries-plugin-does-not-work)
+  * [TimeSeries plugin does not work](#timeseries-plugin-does-not-work)
 
 # Querydata engine does not work
 
@@ -87,7 +87,7 @@ $ docker exec -i -t contaner_id /bin/bash
 
 https://docs.docker.com/engine/admin/systemd/
 
-# TimeSeries Plugin does not work
+# TimeSeries plugin does not work
 
 When trying to test the plugin, the query returns error messages only.
 
