@@ -4,7 +4,7 @@ This tutorial explains how to configure the TimeSeries plugin when using Docker.
 
 ## Prereqs
 
-Docker software has been installed on some Linux server where you have access to and the smartmerserver docker container is up and running. The TimeSeries plugin and the configuration file it uses have been defined in the main configuration file smartmet.conf already.
+Docker software has been installed on some Linux server where you have access to and the smartmetserver docker container is up and running. The TimeSeries plugin and the configuration file it uses have been defined in the main configuration file smartmet.conf already.
 
 ### File timeseries.conf
 
