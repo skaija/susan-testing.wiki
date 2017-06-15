@@ -24,17 +24,8 @@ verbose = true;
 # Note: order is significant
 producers =
 [
-        "hirlam_europe_surface"
-#        "hirlam-knmi_europe_surface",
-#       "icon_world_surface",
-#       "icon_world_pressure",
-#       "gfs_world_surface",
-#       "gfs_world_pressure",
-#       "gem_world_surface",
-#       "gem_world_pressure",
-#       "gensavg_world_surface",
-#       "gensctrl_world_surface",
-#       "hbm-fmi"
+        "hirlam_europe_surface",
+        "hirlam_europe_pressure"
 ];
 
 // types: grid, points
@@ -68,18 +59,18 @@ hirlam_europe_pressure:
 etc...
 
 ```
-2. Use Nano or some other editor to enable more **producers** or to fix directory paths if needed. 
+2. Use Nano or some other editor to enable more **producers** or to fix their directory paths if needed.
 
 Some details and possible values of the producer:
 
 ```
 //  types: grid, points
 //  leveltypes: surface, pressure, model
-//  number_to_keep: Number of files to keep for a producer 
-//  refresh_interval_secs: Refresh interval for a producer in seconds
+//  number_to_keep: Number of files to keep for a producer, for example 2 
+//  refresh_interval_secs: Refresh interval for a producer in seconds, for example 60
 ```
 
-3. You can also give value for **maxthreads** that is used to define how many threads the engine can use simultaneously for loading querydata files. By limiting the number of threads, CPU time is given for the other engines too when starting. This is useful because there are thousands of downloadable querydata. 
+3. You can also give value for **maxthreads** that is used to define how many threads the engine can use simultaneously for loading querydata files. By limiting the number of threads, CPU time is given also for the other engines while memory-mapping new querydata.
 
 ```
 maxthreads = n;
@@ -95,3 +86,12 @@ synchro:
        hostname        ="host"  //Hostname is optional
  };
 ```
+5. You can test querydata by query below that can be used to obtain the information about the currently loaded querydata:
+```
+http://hostname:8080/admin?what=qengine
+```
+You should see something like this:
+
+![](https://github.com/fmidev/smartmet-plugin-wms/wiki/images/QengineData.PNG)
+
+**Note:** Replace hostname with your host machine name, by localhost or by host-ip. This depends on where you have the container you are using.
