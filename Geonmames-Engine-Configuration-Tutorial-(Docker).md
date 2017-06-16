@@ -89,4 +89,52 @@ This is used for defining the user's format for the specification of language an
 locale = "fi_FI.UTF-8";
 ```
 
+### demdir
+This parameter is used to define demdata directory.
+```
+#demdir = "/smartmet/share/gis/rasters/viewfinder";
+```
+
+### maxdemresolution
+This is related to DEM data. If this is omitted, the dem value will always be NaN. Do not use too high resolution data to avoid page faults.
+
+0 meters allows the highest possible resolution.
+50 meters disables Scandinavian 30 m data.
+100 disables global 90 meter data.
+```
+maxdemresolution = 0;
+```
+
+### landcoverdir
+This parameter is used to define landcover data directory.
+```
+#landcoverdir = "/smartmet/share/gis/rasters/globcover";
+```
+
+### database
+This parameter is used to define database settings. **Do NOT** use the full name. Use the alias only because different networks use different full host names but the same aliases.
+```
+database:
+{
+        host     = "localhost";
+        user     = "fminames_user";
+        database = "fminames";
+        pass     = "gamer";
+
+        # For quick memory leak tests with valgrind:
+        where:
+        {
+        }
+}
+```
+
+### cache
+This parameter is used to define the maximum cache size in bytes.
+```
+cache:
+{
+        # Cache maximum size
+        max_size        = 10000000;
+};
+```
 
