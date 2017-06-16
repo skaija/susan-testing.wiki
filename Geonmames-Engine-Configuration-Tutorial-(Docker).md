@@ -139,12 +139,13 @@ cache:
 ```
 
 ### priorities
-This parameter is used to specify:
-* priorities of populations
-* priorities of countries
-* priorities of areas within a country
-* priorities of features 
-* priorities of country specific features
+This parameter is used to specify priorities of:
+   populations
+   features
+   default_features
+   FI_features (country specific) 
+   areas within a country
+   countries
 ```
 priorities:
 {
@@ -159,6 +160,81 @@ etc...
    };
 ```
 
+```
+   features:
+   {
+        default = "default_features";
+        FI      = "FI_features";
+   };
+```
+
+```
+   default_features:
+   {
+        PPLC    = 35;
+        SKI     = 28;
+        PPLA    = 25;
+        PPLG    = 25;
+        PPLA2   = 25;
+        PPLA3   = 25;
+        PPL     = 20;
+        ADM2    = 20;   # we do not know which ones are municipalities around the world
+        ADM3    = 20;
+        PPLX    = 19;
+        ADMD    = 14;
+        ISL     = 12;
+        POST    = 10;
+        default = 0;
+   };
+```
+
+```
+   FI_features:
+   {
+        PPLC    = 35;
+        SKI     = 28;
+        PPLA    = 25;
+        PPLG    = 25;
+        PPL     = 20;
+        PPLA2   = 20;
+        PPLA3   = 20;
+        PPLX    = 19;
+        ISL     = 12;
+        POST    = 10;
+        ADM1    = 0;    # Åland municipalities
+        ADM2    = 0;    # Obsolete category in Finland (only Åland is ADM2)
+        ADM3    = 2;    # Finland municipalities
+        ADMD    = 1;
+        default = 0;
+   };
+´´´
+
+´´´
+   areas:
+   {
+        Helsinki = 2;
+        Espoo    = 1;
+        Vantaa   = 1;
+        Turku    = 1;
+        Tampere  = 1;
+        Oulu     = 1;
+        default  = 0;
+   };
+```
+
+```
+   countries:
+   {
+        FI = 15;
+        AX = 15;
+        SE = 12;
+        NO = 10;
+        DK = 10;
+        EE = 9;
+        default = 0;
+   };
+
+};
 ```
 
 
