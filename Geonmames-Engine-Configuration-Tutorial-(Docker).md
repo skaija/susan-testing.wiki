@@ -141,11 +141,11 @@ cache:
 ### priorities
 This parameter is used to specify priorities of:
 * populations 
-* features
-* default_features (Feature priority for a particular region or country)
-* FI_features (Country specific features) 
-* areas within a country (Priorities of areas within a country)
-* countries (The country code from the [ISO 3166-1 aplha-2 codes](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) along with the priority index)
+* features 
+* default_features (feature priority for a particular region or country)
+* FI_features (country specific features) 
+* areas within a country (priorities of areas within a country)
+* countries (the country code from the [ISO 3166-1 aplha-2 codes](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) along with the priority index)
 ```
 priorities:
 {
