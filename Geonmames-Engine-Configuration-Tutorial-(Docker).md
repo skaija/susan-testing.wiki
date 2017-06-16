@@ -98,9 +98,9 @@ This parameter is used to define demdata directory.
 ### maxdemresolution
 This is related to DEM data. If this is omitted, the dem value will always be NaN. Do not use too high resolution data to avoid page faults.
 
-0 meters allows the highest possible resolution.
-50 meters disables Scandinavian 30 m data.
-100 disables global 90 meter data.
+* 0 meters allows the highest possible resolution.
+* 50 meters disables Scandinavian 30 m data.
+* 100 disables global 90 meter data.
 ```
 maxdemresolution = 0;
 ```
@@ -137,4 +137,28 @@ cache:
         max_size        = 10000000;
 };
 ```
+
+### priorities
+This parameter is used to specify:
+* priorities of populations
+* priorities of countries
+* priorities of areas within a country
+* priorities of features 
+* priorities of country specific features
+```
+priorities:
+{
+   # Divide population to get score
+
+   populations:
+   {
+      FI = 2000;        // Finland
+      AX = 2000;        // Aland
+      EE = 10000;       // Estonia
+etc...
+   };
+```
+
+```
+
 
