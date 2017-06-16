@@ -1,0 +1,70 @@
+# Tutorial
+
+This tutorial explains how to configure the geonames engine of the SmartMet Server when using Docker.
+
+## Prereqs
+
+Docker software has been installed on some Linux server where you have access to already and the smartmetserver docker container is up and running.
+The geonames engine and the configuration file it uses have been defined in the main configuration file smartmet.conf already.
+
+### File geonames.conf
+
+The purpose of the file "geonames.conf" is to define several parameters that are needed for specifying the location services. If you followed the “SmartMet Server Tutorial (Docker)” you have your configuration folders and files in the host machine at $HOME/docker-smartmetserver/smartmetconf but inside Docker they show up under /etc/smartmet. 
+
+1. Go to the correct directory and enter command below to review the file:
+
+
+```
+$ less geonames.conf
+```
+
+You will see something like this:
+
+```
+# This is mostly for debugging
+
+verbose = false;
+
+# Fix roadstation names to be splittable into words
+
+remove_underscores = true;
+
+# This affects autocomplete. For example using en_US would mean
+# Ä and A would be considered equivalent.
+
+locale = "fi_FI.UTF-8";
+
+# DEM data. If this is omitted, the dem value will always be NaN
+#demdir = "/smartmet/share/gis/rasters/viewfinder";
+
+# Do not use too high resolution data to avoid page faults
+# 0 meters = allow highest possible resolution
+# 50 meters disables Scandinavian 30 m data.
+# 100 disables global 90 meter data.
+
+maxdemresolution = 0;
+
+# LandCover data
+#landcoverdir = "/smartmet/share/gis/rasters/globcover";
+
+# Database settings. Do NOT use the full name, use the alias only
+# because different networks use different full host names but
+# the same alias.
+
+database:
+{
+        disable  = false;
+        host     = "localhost";
+        user     = "fminames_user";
+        database = "fminames";
+        pass     = "gamer";
+
+        # For quick memory leak tests with valgrind:
+        where:
+        {
+        #       geonames = "keyword='synop_fi'";
+        }
+
+```
+
+2. Use Nano or some other editor to enable/disable parameters or to change their values if needed.
