@@ -55,7 +55,7 @@ $ docker ps –a
 $ docker network inspect bridge
 ```
 
-8. Test your setup by the command below for example:
+8. Test your setup by the command below for example. It should fetch the temperature forecasted for the city of Helsinki.
 
 ```
 http://hostname:8080/timeseries?format=debug&place=Helsinki&param=name,time,temperature
