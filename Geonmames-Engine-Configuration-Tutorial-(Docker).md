@@ -68,3 +68,25 @@ database:
 ```
 
 2. Use Nano or some other editor to enable/disable parameters or to change their values if needed.
+
+## Parameters
+
+### verbose 
+This is mostly used for debugging and is set to false by default.
+```
+verbose = false;
+```
+
+### remove_underscores
+This is used to state whether the station names should be splittable into words or not.
+```
+remove_underscores = true;
+```
+
+### locale
+This is used for defining the user's format for the specification of language and affects autocomplete too. For example using en_US would mean that Ä and A would be considered equivalent. Example of the locale for Finnish language below: 
+```
+locale = "fi_FI.UTF-8";
+```
+
+
