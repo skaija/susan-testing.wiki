@@ -141,7 +141,7 @@ cache:
 ### priorities
 This parameter is used to specify priorities of:
 * populations 
-* features (Feature priority for a particular region or country)
+* features
 * default_features (Feature priority for a particular region or country)
 * FI_features (Country specific features: for example PPLD = populated place and SKI = skiing place) 
 * areas within a country (Priorities of areas within a country)
