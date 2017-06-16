@@ -145,7 +145,7 @@ This parameter is used to specify priorities of:
 * default_features (Feature priority for a particular region or country)
 * FI_features (Country specific features: for example PPLD = populated place and SKI = skiing place) 
 * areas within a country (Priorities of areas within a country)
-* countries (The country code from the ISO 3166-1 alpha-2 codes along with the priority index)
+* countries (The country code from the [ISO 3166-1 aplha-2 codes](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) along with the priority index)
 ```
 priorities:
 {
