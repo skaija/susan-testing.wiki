@@ -140,12 +140,12 @@ cache:
 
 ### priorities
 This parameter is used to specify priorities of:
-   populations
-   features
-   default_features
-   FI_features (country specific) 
-   areas within a country
-   countries
+* populations
+* features
+* default_features
+* FI_features (country specific) 
+* areas within a country
+* countries
 ```
 priorities:
 {
