@@ -143,7 +143,7 @@ This parameter is used to specify priorities of:
 * populations 
 * features
 * default_features (Feature priority for a particular region or country)
-* FI_features (Country specific features: for example PPLD = populated place and SKI = skiing place) 
+* FI_features (Country specific features) 
 * areas within a country (Priorities of areas within a country)
 * countries (The country code from the [ISO 3166-1 aplha-2 codes](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) along with the priority index)
 ```
@@ -171,14 +171,14 @@ etc...
 ```
    default_features:
    {
-        PPLC    = 35;
-        SKI     = 28;
+        PPLC    = 35;    // populated place
+        SKI     = 28;    // skiing place
         PPLA    = 25;
         PPLG    = 25;
         PPLA2   = 25;
         PPLA3   = 25;
         PPL     = 20;
-        ADM2    = 20;   # we do not know which ones are municipalities around the world
+        ADM2    = 20;    // we do not know which ones are municipalities around the world
         ADM3    = 20;
         PPLX    = 19;
         ADMD    = 14;
@@ -191,8 +191,8 @@ etc...
 ```
    FI_features:
    {
-        PPLC    = 35;
-        SKI     = 28;
+        PPLC    = 35;    // populated place
+        SKI     = 28;    // skiing place
         PPLA    = 25;
         PPLG    = 25;
         PPL     = 20;
@@ -201,9 +201,9 @@ etc...
         PPLX    = 19;
         ISL     = 12;
         POST    = 10;
-        ADM1    = 0;    # Åland municipalities
-        ADM2    = 0;    # Obsolete category in Finland (only Åland is ADM2)
-        ADM3    = 2;    # Finland municipalities
+        ADM1    = 0;     // Åland municipalities
+        ADM2    = 0;     // Obsolete category in Finland (only Åland is ADM2)
+        ADM3    = 2;     // Finland municipalities
         ADMD    = 1;
         default = 0;
    };
