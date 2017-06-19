@@ -108,6 +108,8 @@ etc...
     };
 
 ```
+**Note:** You can review [Attributes table](https://github.com/fmidev/smartmet-plugin-timeseries/wiki/SmartMet-plugin-TimeSeries#plugin-configuration-file) for more details about the attributes.
+
 3. Test the plugin. The URL of the HTTP request contains parameters that have to be delivered to the TimeSeries plugin. For example, the following request fetches the temperature forecasted for the city of Helsinki:
 ```
 http://hostname:8080/timeseries?format=debug&place=Helsinki&param=name,time,temperature
