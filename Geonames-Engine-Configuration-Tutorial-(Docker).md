@@ -64,7 +64,7 @@ database:
         {
         #       geonames = "keyword='synop_fi'";
         }
-
+etc...
 ```
 
 2. Use Nano or some other editor to enable/disable parameters or to change their values if needed.
