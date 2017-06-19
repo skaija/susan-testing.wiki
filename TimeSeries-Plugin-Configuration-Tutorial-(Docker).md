@@ -20,6 +20,49 @@ You will see something like this:
 
 ![](https://github.com/skaija/susan-testing/blob/master/TimeSeriesConf.PNG)
 
+2. Use Nano or some other editor to enable/disable configuration attributes or to change their values if needed.
+
+## Configuration attributes
+
+### language 
+This is used to define the default language used in the response (e.g. "fi", "sv", "en")
+```
+language             = "en";
+```
+
+### locale
+This is used to define the default locale value (e.g. "fi_FI") 
+```
+locale               = "en_US.utf8";
+```
+
+### observation_disabled
+This attribute can be used to enable/disable the usage of the Observation-engine. It can have values "true" or "false" 
+```
+observation_disabled = true;
+```
+
+### precision
+This attribute is used to define a list of precision names that can be used with the "precision" parameter when requesting the data. Review the table below for more details.
+```
+precision:
+{
+        // default is the first one listed
+
+        enabled = ["normal","double","full"];
+
+        // normal output mode for meteograms & tables
+        normal:
+        {
+                default                 = 0;
+                Precipitation1h        = 1;
+        SigWaveHeight        = 1;
+        CorrectedReflectivity    = 1;
+        TotalPrecipitationF0    = 1;
+etc...
+```
+
+
 The table below describes the configuration attributes that can be defined in the Plugin configuration file.
 
 <table>
@@ -55,8 +98,6 @@ In addition to this, the meaning of these attributes are also defined on the par
 <tr><td> table </td><td>he PostGIS table name.</td></tr>
 <tr><td>field</td><td>The PostGIS column name.</td></tr>
 </table>
-
-2. Make any changes needed
 
 3. Test the plugin. The URL of the HTTP request contains parameters that have to be delivered to the TimeSeries plugin. For example, the following request fetches the temperature forecasted for the city of Helsinki:
 ```
