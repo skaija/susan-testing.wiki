@@ -43,7 +43,11 @@ observation_disabled = true;
 ```
 
 ### precision
-This attribute is used to define a list of precision names that can be used with the "precision" parameter when requesting the data. Typically the following precision names are defined: "normal", "double", and "full". In addition to this, the meaning of these attributes is also defined on the parameter level later in this configuration file. In other words, the "normal" precision for the parameter X might be 2 decimals while the "normal" precision for the parameter Z might be 5 decimals. All the precision attributes are defined in the configuration file.
+This attribute is used to define a list of precision names that can be used with the "precision" parameter when requesting the data. Typically the following precision names are defined: 
+* normal
+* double
+* full 
+In addition to this, the meaning of these attributes is also defined on the parameter level later in this configuration file. In other words, the "normal" precision for the parameter X might be 2 decimals while the "normal" precision for the parameter Z might be 5 decimals. All the precision attributes are defined in the configuration file.
 ```
 precision:
 {
@@ -52,6 +56,8 @@ precision:
         enabled = ["normal","double","full"];
 
         // normal output mode for meteograms & tables
+```
+```
         normal:
         {
                 default                 = 0;
@@ -62,6 +68,33 @@ precision:
 etc...
 ```
 
+```
+double:
+    {
+        default            = 1;
+
+        PrecipitationForm    = 0;
+        PrecipitationType    = 0;
+        WeatherSymbol1        = 0;
+        WeatherSymbol3        = 0;
+
+        CorrectedReflectivity    = 2;
+        TotalPrecipitationF0    = 2;
+        TotalPrecipitationF10    = 2;
+etc...
+```
+
+```
+full:
+    {
+        default            = 16;
+
+        PrecipitationForm    = 0;
+        PrecipitationType    = 0;
+        WeatherSymbol1        = 0;
+        WeatherSymbol3        = 0;
+    };
+```
 3. Test the plugin. The URL of the HTTP request contains parameters that have to be delivered to the TimeSeries plugin. For example, the following request fetches the temperature forecasted for the city of Helsinki:
 ```
 http://hostname:8080/timeseries?format=debug&place=Helsinki&param=name,time,temperature
