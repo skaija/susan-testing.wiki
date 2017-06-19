@@ -59,23 +59,58 @@ hirlam_europe_pressure:
 etc...
 
 ```
-2. Use Nano or some other editor to enable more **producers** or to fix their directory paths if needed.
+2. Use Nano or some other editor to enable/disable parameters or to change their values if needed.
 
+## Parameters
+
+### verbose 
+This is mostly used for debugging and is set to false by default.
+```
+verbose = false;
+```
+### producers
+
+This parameter is used to list all producers in use.
+```
+producers =
+[
+        "hirlam_europe_surface",
+        "hirlam_europe_pressure"
+];
+```
+### hirlam_europe_surface
+
+Producer specific values are listed under each producer in use:
+
+```
+hirlam_europe_surface:
+{
+        alias                   = "hirlam";
+        directory               = "/smartmet/data/hirlam/eurooppa/pinta/querydata";
+        pattern                 = ".*_hirlam_eurooppa_pinta\.sqd$";
+        forecast                = true;
+        type                    = "grid";
+        leveltype               = "surface";
+        refresh_interval_secs   = 60;
+        number_to_keep          = 4;
+        multifile               = true;
+};
+```
 Some details and possible values of the producer:
-
 ```
 //  types: grid, points
 //  leveltypes: surface, pressure, model
 //  number_to_keep: Number of files to keep for a producer, for example 2 
 //  refresh_interval_secs: Refresh interval for a producer in seconds, for example 60
 ```
-
-3. You can also give value for **maxthreads** that is used to define how many threads the engine can use simultaneously for loading querydata files. By limiting the number of threads, CPU time is given also for the other engines while memory-mapping new querydata.
+### maxthreads
+This parameter is used to define how many threads the engine can use simultaneously for loading querydata files. By limiting the number of threads, CPU time is given also for the other engines while memory-mapping new querydata.
 
 ```
 maxthreads = n;
 ```
-4. Configuring **synchronization (optional)** is useful if there are many backends. It defines settings querydata-engines use to keep their content in sync with others.
+### synchronization (optional)
+This parameter is useful if there are many backends. It defines settings querydata-engines use to keep their content in sync with others.
 
 ```
 //Synchronization configuration (optional)
@@ -86,7 +121,7 @@ synchro:
        hostname        ="host"  //Hostname is optional
  };
 ```
-5. You can test querydata by query below that can be used to obtain the information about the currently loaded querydata:
+3. You can test querydata by query below that can be used to obtain the information about the currently loaded querydata:
 ```
 http://hostname:8080/admin?what=qengine
 ```
