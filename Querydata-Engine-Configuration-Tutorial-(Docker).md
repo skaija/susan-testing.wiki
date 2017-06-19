@@ -59,9 +59,9 @@ hirlam_europe_pressure:
 etc...
 
 ```
-2. Use Nano or some other editor to enable/disable parameters or to change their values if needed.
+2. Use Nano or some other editor to enable/disable Configuration attributes or to change their values if needed.
 
-## Parameters
+## Configuration attributes
 
 ### verbose 
 This is mostly used for debugging and is set to false by default.
