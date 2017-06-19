@@ -44,20 +44,24 @@ observation_disabled = true;
 
 ### precision
 This attribute is used to define a list of precision names that can be used with the "precision" parameter when requesting the data. Typically the following precision names are defined: 
+
 * normal
 * double
 * full 
+
 In addition to this, the meaning of these attributes is also defined on the parameter level later in this configuration file. In other words, the "normal" precision for the parameter X might be 2 decimals while the "normal" precision for the parameter Z might be 5 decimals. All the precision attributes are defined in the configuration file.
+
 ```
 precision:
 {
         // default is the first one listed
 
         enabled = ["normal","double","full"];
+```
 
+```
         // normal output mode for meteograms & tables
-```
-```
+
         normal:
         {
                 default                 = 0;
@@ -65,11 +69,17 @@ precision:
         SigWaveHeight        = 1;
         CorrectedReflectivity    = 1;
         TotalPrecipitationF0    = 1;
+        TotalPrecipitationF10    = 1;
+        TotalPrecipitationF25    = 1;
+        TotalPrecipitationF50    = 1;
+        TotalPrecipitationF75    = 1;
 etc...
 ```
 
 ```
-double:
+    // double precision for graphs
+
+    double:
     {
         default            = 1;
 
@@ -85,7 +95,9 @@ etc...
 ```
 
 ```
-full:
+    // full precision for math etc
+
+    full:
     {
         default            = 16;
 
@@ -94,6 +106,7 @@ full:
         WeatherSymbol1        = 0;
         WeatherSymbol3        = 0;
     };
+
 ```
 3. Test the plugin. The URL of the HTTP request contains parameters that have to be delivered to the TimeSeries plugin. For example, the following request fetches the temperature forecasted for the city of Helsinki:
 ```
