@@ -90,7 +90,7 @@ locale = "fi_FI.UTF-8";
 ```
 
 ### demdir
-This parameter is used to define demdata directory.
+This attribute is used to define demdata directory.
 ```
 #demdir = "/smartmet/share/gis/rasters/viewfinder";
 ```
@@ -106,13 +106,13 @@ maxdemresolution = 0;
 ```
 
 ### landcoverdir
-This parameter is used to define landcover data directory.
+This attribute is used to define landcover data directory.
 ```
 #landcoverdir = "/smartmet/share/gis/rasters/globcover";
 ```
 
 ### database
-This parameter is used to define database settings. **Do NOT** use the full name. Use the alias only because different networks use different full host names but the same aliases.
+This attribute is used to define database settings. **Do NOT** use the full name. Use the alias only because different networks use different full host names but the same aliases.
 ```
 database:
 {
@@ -129,7 +129,7 @@ database:
 ```
 
 ### cache
-This parameter is used to define the maximum cache size in bytes.
+This attribute is used to define the maximum cache size in bytes.
 ```
 cache:
 {
@@ -139,7 +139,7 @@ cache:
 ```
 
 ### priorities
-This parameter is used to specify priorities of:
+This attribute is used to specify priorities of:
 * populations 
 * features / default_features (feature priority for a particular region or country)
 * FI_features (country specific features) 
