@@ -187,4 +187,8 @@ etc...
 };
 ```
 
+3. You can test the Geonames engine (geoengine) by the timeseries plugin with query below that can be used to fetch the temperature forecasted for the city of Turku:
 
+```
+http://hostname:8080/timeseries?format=debug&place=Turku&param=name,time,temperature
+```
