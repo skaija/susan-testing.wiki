@@ -13,59 +13,13 @@ The purpose of the file "geonames.conf" is to define several configuration attri
 
 1. Go to the correct directory and enter command below to review the file:
 
-
 ```
 $ less geonames.conf
 ```
 
 You will see something like this:
 
-```
-# This is mostly for debugging
-
-verbose = false;
-
-# Fix roadstation names to be splittable into words
-
-remove_underscores = true;
-
-# This affects autocomplete. For example using en_US would mean
-# Ä and A would be considered equivalent.
-
-locale = "fi_FI.UTF-8";
-
-# DEM data. If this is omitted, the dem value will always be NaN
-#demdir = "/smartmet/share/gis/rasters/viewfinder";
-
-# Do not use too high resolution data to avoid page faults
-# 0 meters = allow highest possible resolution
-# 50 meters disables Scandinavian 30 m data.
-# 100 disables global 90 meter data.
-
-maxdemresolution = 0;
-
-# LandCover data
-#landcoverdir = "/smartmet/share/gis/rasters/globcover";
-
-# Database settings. Do NOT use the full name, use the alias only
-# because different networks use different full host names but
-# the same alias.
-
-database:
-{
-        disable  = false;
-        host     = "localhost";
-        user     = "fminames_user";
-        database = "fminames";
-        pass     = "gamer";
-
-        # For quick memory leak tests with valgrind:
-        where:
-        {
-        #       geonames = "keyword='synop_fi'";
-        }
-etc...
-```
+![](https://github.com/fmidev/smartmet-plugin-wms/wiki/images/GeoNames.PNG)
 
 2. Use Nano or some other editor to enable/disable configuration attributes or to change their values if needed.
 
