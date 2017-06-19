@@ -4,7 +4,7 @@ This tutorial explains how to configure the geonames engine of the SmartMet Serv
 
 ## Prereqs
 
-Docker software has been installed on some Linux server where you have access to already and the smartmetserver docker container is up and running.
+Docker software has been installed on some Linux server where you have access to and the smartmetserver docker container is up and running.
 The geonames engine and the configuration file it uses have been defined in the main configuration file smartmet.conf already.
 
 ### File geonames.conf
