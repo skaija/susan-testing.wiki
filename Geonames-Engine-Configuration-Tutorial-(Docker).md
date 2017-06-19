@@ -192,3 +192,5 @@ etc...
 ```
 http://hostname:8080/timeseries?format=debug&place=Turku&param=name,time,temperature
 ```
+
+**Note:** Replace hostname with your host machine name, by localhost or by host-ip. This depends on where you have the container you are using.
