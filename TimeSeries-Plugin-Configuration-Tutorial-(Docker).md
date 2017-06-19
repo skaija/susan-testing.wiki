@@ -25,25 +25,25 @@ You will see something like this:
 ## Configuration attributes
 
 ### language 
-This is used to define the default language used in the response (e.g. "fi", "sv", "en")
+This attribute is used to define the default language used in the response (e.g. "fi", "sv", "en").
 ```
 language             = "en";
 ```
 
 ### locale
-This is used to define the default locale value (e.g. "fi_FI") 
+This attribute is used to define the default locale value (e.g. "fi_FI", "en_US.utf8"). 
 ```
 locale               = "en_US.utf8";
 ```
 
 ### observation_disabled
-This attribute can be used to enable/disable the usage of the Observation-engine. It can have values "true" or "false" 
+This attribute can be used to enable/disable the usage of the Observation-engine. It can have values "true" or "false". 
 ```
 observation_disabled = true;
 ```
 
 ### precision
-This attribute is used to define a list of precision names that can be used with the "precision" parameter when requesting the data. Review the table below for more details.
+This attribute is used to define a list of precision names that can be used with the "precision" parameter when requesting the data. Review the Attributes table below for more details.
 ```
 precision:
 {
@@ -61,7 +61,7 @@ precision:
         TotalPrecipitationF0    = 1;
 etc...
 ```
-
+## Attributes table
 
 The table below describes the configuration attributes that can be defined in the Plugin configuration file.
 
