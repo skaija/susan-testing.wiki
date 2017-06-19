@@ -9,7 +9,7 @@ The geonames engine and the configuration file it uses have been defined in the 
 
 ### File geonames.conf
 
-The purpose of the file "geonames.conf" is to define several parameters that are needed for specifying the location services. If you followed the “SmartMet Server Tutorial (Docker)” you have your configuration folders and files in the host machine at $HOME/docker-smartmetserver/smartmetconf but inside Docker they show up under /etc/smartmet. 
+The purpose of the file "geonames.conf" is to define several configuration attributes that are needed for specifying the location services. If you followed the “SmartMet Server Tutorial (Docker)” you have your configuration folders and files in the host machine at $HOME/docker-smartmetserver/smartmetconf but inside Docker they show up under /etc/smartmet. 
 
 1. Go to the correct directory and enter command below to review the file:
 
