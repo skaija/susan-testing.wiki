@@ -25,13 +25,13 @@ You will see something like this:
 ## Configuration attributes
 
 ### language 
-This attribute is used to define the default language used in the response (e.g. "fi", "sv", "en").
+This attribute defines the default language used in the response of a request (e.g. "fi", "sv", "en").
 ```
 language             = "en";
 ```
 
 ### locale
-This attribute is used to define the default locale value (e.g. "fi_FI", "en_US.utf8"). 
+This attribute defines the default locale value (e.g. "fi_FI", "en_US.utf8") of the names and abbreviations used for week days (Sunday, monday / Sun, Mon, etc.) and months (January, February / Jan, Feb, etc.).
 ```
 locale               = "en_US.utf8";
 ```
@@ -40,6 +40,12 @@ locale               = "en_US.utf8";
 This attribute can be used to enable/disable the usage of the Observation-engine. It can have values "true" or "false". 
 ```
 observation_disabled = true;
+```
+
+### postgis
+Postgis attribute is set to true to disable PostGIS shapes. Alternatively one can leave out the entire postgis section.
+```
+postgis.disabled     = true;
 ```
 
 ### precision
