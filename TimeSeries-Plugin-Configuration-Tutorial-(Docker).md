@@ -43,7 +43,7 @@ observation_disabled = true;
 ```
 
 ### postgis
-Postgis attribute is set to true to disable PostGIS shapes. Alternatively one can leave out the entire postgis section.
+Postgis attribute can be used to enable/disable PostGIS shapes. It can have values "true" or "false". Alternatively one can leave out the entire postgis section.
 ```
 postgis.disabled     = true;
 ```
