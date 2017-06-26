@@ -205,6 +205,8 @@ This attribute is used to prioritize certain areas more than the others. The are
    };
 ```
 **Priorities / countries**
+
+This attribute can be used to prioritize certain countries more than the other countries. We have emphasized the Nordic countries and the close neighbor Estonia.
 ```
    countries:
    {
