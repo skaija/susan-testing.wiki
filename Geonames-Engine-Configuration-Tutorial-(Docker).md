@@ -44,15 +44,15 @@ locale = "fi_FI.UTF-8";
 ```
 
 ### demdir
-This attribute is used to define demdata directory where global topographic data has been stored (DEM = Digital Elevation Model). 
+This attribute is used to define directory where global topographic data has been stored (DEM = Digital Elevation Model). 
 ```
 #demdir = "/smartmet/share/gis/rasters/viewfinder";
 ```
-DEM Data is assumed to be in the form of the Viewfinder project (SRTM):
+DEM data is assumed to be in the form of the Viewfinder project (SRTM):
 ```
 http://viewfinderpanoramas.org/dem3.html
 ```
-The Viewfinder offers data in 1 and 3 arc-seconds pieces. At FMI also 9 arc-second versions have been calculated.
+The Viewfinder offers data in 1 and 3 arc-second pieces. At FMI also 9 arc-second versions have been calculated.
 
 ### maxdemresolution
 
@@ -68,7 +68,12 @@ maxdemresolution = 0;
 ```
 
 ### landcoverdir
-This attribute is used to define landcover data directory.
+
+This attribute is used to define directory where global land use data has been stored in SRTM format. In practice the data is assumed to be GlobCover data:
+
+http://due.esrin.esa.int/page_globcover.php
+
+If attributes demdir and/or landcoverdir are not set, landscape corrections cannot be made for temperature forecasts. In normal conditions, the temperature falls as it goes higher.
 ```
 #landcoverdir = "/smartmet/share/gis/rasters/globcover";
 ```
