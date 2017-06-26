@@ -69,14 +69,17 @@ maxdemresolution = 0;
 
 ### landcoverdir
 
-This attribute is used to define directory where global land use data has been stored in SRTM format. In practice the data is assumed to be GlobCover data:
-
-http://due.esrin.esa.int/page_globcover.php
-
-If attributes demdir and/or landcoverdir are not set, landscape corrections cannot be made for temperature forecasts. In normal conditions, the temperature falls as it goes higher.
+This attribute is used to define directory where global land use data has been stored in SRTM format. 
 ```
 #landcoverdir = "/smartmet/share/gis/rasters/globcover";
 ```
+
+In practice the data is assumed to be GlobCover data:
+```
+http://due.esrin.esa.int/page_globcover.php
+```
+
+If attributes demdir and/or landcoverdir are not set, landscape corrections cannot be made for temperature forecasts. In normal conditions, the temperature falls as it goes higher.
 
 ### database
 This attribute is used to define database settings. **Do NOT** use the full name. Use the alias only because different networks use different full host names but the same aliases.
