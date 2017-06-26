@@ -52,7 +52,7 @@ DEM Data is assumed to be in the form of the Viewfinder project (SRTM):
 ```
 http://viewfinderpanoramas.org/dem3.html
 ```
-The Viewfinder offers data in 1 and 3 arc seconds in pieces. At FMI also 9 arc second versions have been calculated.
+The Viewfinder offers data in 1 and 3 arc-second pieces. At FMI also 9 arc-second versions have been calculated.
 
 ### maxdemresolution
 
