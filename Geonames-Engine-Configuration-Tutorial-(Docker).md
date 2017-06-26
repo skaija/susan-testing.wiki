@@ -48,7 +48,7 @@ This attribute is used to define directory where global topographic data has bee
 ```
 #demdir = "/smartmet/share/gis/rasters/viewfinder";
 ```
-DEM data is assumed to be in the format provided by the Viewfinder project (SRTM):
+DEM data is assumed to be in the format provided by the Viewfinder project (SRTM). For more details about that you can review:
 ```
 http://viewfinderpanoramas.org/dem3.html
 ```
