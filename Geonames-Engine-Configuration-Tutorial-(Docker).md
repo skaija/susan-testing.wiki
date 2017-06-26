@@ -44,11 +44,11 @@ locale = "fi_FI.UTF-8";
 ```
 
 ### demdir
-This attribute is used to define demdata directory where global topographic data has been stored. DEM = digital elevation model. 
+This attribute is used to define demdata directory where global topographic data has been stored (DEM = Digital Elevation Model). 
 ```
 #demdir = "/smartmet/share/gis/rasters/viewfinder";
 ```
-Data is assumed to be in the form of the Viewfinder project (SRTM):
+DEM Data is assumed to be in the form of the Viewfinder project (SRTM):
 ```
 http://viewfinderpanoramas.org/dem3.html
 ```
