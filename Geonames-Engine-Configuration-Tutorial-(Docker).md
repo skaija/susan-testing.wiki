@@ -74,7 +74,7 @@ This attribute is used to define directory where global land use data has been s
 #landcoverdir = "/smartmet/share/gis/rasters/globcover";
 ```
 
-In practice the data is assumed to be GlobCover data:
+In practice the data is assumed to be GlobCover data. For more details about that you can review:
 ```
 http://due.esrin.esa.int/page_globcover.php
 ```
