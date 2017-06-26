@@ -136,7 +136,7 @@ etc...
 ```
 **Priorities / features**
 
-Features are used to define how the place name type is prioritized in each country. The list of types can be found here:
+Features are used to define how the place name type is prioritized in each country. The list of types can be found at:
 ```
 http://www.geonames.org/export/codes.html
 ```
