@@ -79,7 +79,7 @@ In practice the data is assumed to be GlobCover data. For more details about tha
 http://due.esrin.esa.int/page_globcover.php
 ```
 
-If attributes demdir and/or landcoverdir are not set, landscape corrections cannot be made for temperature forecasts. In normal conditions, the temperature falls as it goes higher.
+**Note:** If attributes demdir and/or landcoverdir are not set, landscape corrections cannot be made for temperature forecasts. In normal conditions, the temperature falls as it goes higher.
 
 ### database
 This attribute is used to define database settings. **Do NOT** use the full name. Use the alias only because different networks use different full host names but the same aliases.
