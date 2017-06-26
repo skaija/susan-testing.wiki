@@ -112,8 +112,9 @@ cache:
 This attribute is used to define how each place name is scored for the autocomplete plugin when using serach location. The higher the score, the higher the name will be raised when the first letters of the name are written to the autocomplete. Priorities are defined for:
 
 * populations 
-* features / default_features (feature priority for a particular region or country)
-* FI_features (country specific features) 
+* features 
+* default_features (default feature priority for a particular region)
+* FI_features (feature priority for a specific country) 
 * areas within a country (priorities of areas within a country)
 * countries (the country code from the [ISO 3166-1 aplha-2 codes](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) along with the priority index)
 
