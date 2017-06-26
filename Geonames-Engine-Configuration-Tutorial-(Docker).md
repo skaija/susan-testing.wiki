@@ -109,14 +109,19 @@ cache:
 ```
 
 ### priorities
-This attribute is used to specify priorities of:
+This attribute is used to define how each place name is scored for the autocomplete plugin when using serach location. The higher the score, the higher the name will be raised when the first letters of the name are written to the autocomplete. Priorities are defined for:
+
 * populations 
 * features / default_features (feature priority for a particular region or country)
 * FI_features (country specific features) 
 * areas within a country (priorities of areas within a country)
 * countries (the country code from the [ISO 3166-1 aplha-2 codes](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) along with the priority index)
+
+**priorities / populations**
+
+Defines the divisor of the population of the place to get scoring based on population.
+The default value at FMI is 100,000, but it does not work well for some of the most populous countries. For example smaller Chinese million cities get too high a score. Instead a greater weight has been given to Scandinavia at FMI.
 ```
-priorities:
 {
    # Divide population to get score
 
@@ -128,7 +133,7 @@ priorities:
 etc...
    };
 ```
-
+** Priorities / features and default_features
 ```
    features:
    {
