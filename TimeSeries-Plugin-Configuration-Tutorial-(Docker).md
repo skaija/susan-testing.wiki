@@ -42,8 +42,8 @@ This attribute can be used to enable/disable the usage of the Observation-engine
 observation_disabled = true;
 ```
 
-### postgis
-Postgis attribute can be used to enable/disable PostGIS shapes. It can have values "true" or "false". Alternatively one can leave out the entire postgis section.
+### postgis.disabled
+This attribute can be used to enable/disable PostGIS shapes. It can have values "true" or "false". Alternatively one can leave out the entire postgis section.
 ```
 postgis.disabled     = true;
 ```
