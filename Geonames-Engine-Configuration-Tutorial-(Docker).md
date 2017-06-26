@@ -190,6 +190,8 @@ Capitals, ski resorts, capitals of counties, etc. are emphasized under default_f
    };
 ```
 **Priorities / areas**
+
+This attribute is used to prioritize certain areas more than the others. The area here refers to the name of the area that is assigned to the place name in autocomplete. The area can be for example Kallio (district in Helsinki) or Berlin (town in Germany). Extra points are given to districts of the biggest cities, because they often have more inhabitants than the smallest municipalities.
 ```
    areas:
    {
