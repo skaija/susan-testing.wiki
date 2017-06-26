@@ -113,9 +113,9 @@ This attribute is used to define how each place name is scored for the autocompl
 
 * populations 
 * features 
-  - default_features (default feature priority for a particular region)
-  - FI_features (feature priority for a specific country) 
-* areas within a country (priorities of areas within a country)
+  - default_features (default feature priorities for particular regions)
+  - FI_features (feature priorities for a specific country) 
+* areas (priorities of areas within a country)
 * countries (the country code from the [ISO 3166-1 aplha-2 codes](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) along with the priority index)
 
 **priorities / populations**
