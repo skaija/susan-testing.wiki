@@ -133,13 +133,16 @@ The default value at FMI is 100,000, but it does not work well for some of the m
 etc...
    };
 ```
-** Priorities / features and default_features
+** Priorities / features**
 ```
    features:
    {
         default = "default_features";
         FI      = "FI_features";
    };
+```
+** Priorities / default_features**
+```
    default_features:
    {
         PPLC    = 35;    // populated place
@@ -158,7 +161,7 @@ etc...
         default = 0;
    };
 ```
-
+** Priorities / FI_features**
 ```
    FI_features:
    {
@@ -179,7 +182,7 @@ etc...
         default = 0;
    };
 ```
-
+** Priorities / areas**
 ```
    areas:
    {
@@ -192,7 +195,7 @@ etc...
         default  = 0;
    };
 ```
-
+** Priorities / countries**
 ```
    countries:
    {
