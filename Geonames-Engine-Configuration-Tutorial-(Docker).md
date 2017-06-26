@@ -135,6 +135,12 @@ etc...
    };
 ```
 **Priorities / features**
+
+Defines how the place name type is prioritized in each country. The list of types can be found here:
+```
+http://www.geonames.org/export/codes.html
+```
+Capitals, ski resorts, capitals of counties, etc. are emphasized in the examples below. It might be good to emphasize places like airports and ports too. Finland has its own setups because Åland is an autonomous region and has its own codes for place names.
 ```
    features:
    {
