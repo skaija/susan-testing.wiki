@@ -56,8 +56,7 @@ The Viewfinder offers data in 1 and 3 arc-second pieces. At FMI also 9 arc-secon
 
 ### maxdemresolution
 
-This attribute is used to set the precision limit in kilometers. No more accurate DEM data than the limit value is used. 
-1 arc-second is about 30 meters, 3 arc-seconds is about 90 meters and 9 arc-seconds is about 270 meters. The 1 arc-second data covers only Scandinavia and the Alps, so it takes less than 10 gigabytes of memory. The 3 arc-second data takes about 90 gigabytes of memory. Restricting the resolution may help to avoid page faults if the server does not have much memory. 
+This attribute is used to set the precision limit in kilometers. No more accurate DEM data than the limit value is used. 1 arc-second is about 30 meters, 3 arc-seconds is about 90 meters and 9 arc-seconds is about 270 meters. The 1 arc-second data covers only Scandinavia and the Alps, so it takes less than 10 gigabytes of memory. The 3 arc-second data takes about 90 gigabytes of memory and the 9 arc-second data 3*3 meaning 9 times less than the 3 arc second-data. Restricting the resolution may help to avoid page faults if the server does not have much memory. 
 
 * 0 meters allows the highest possible resolution.
 * 50 meters disables Scandinavian 30 m data.
