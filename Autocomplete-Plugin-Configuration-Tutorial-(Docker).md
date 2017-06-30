@@ -34,7 +34,7 @@ products:
 
 ## Configuration attributes
 
-It is recommended to set the default values for the following parameters at least in the autocomplete.conf file: 
+It is recommended to set default values for the following parameters at least in the autocomplete.conf file: 
 * keyword
 * lang
 * max
