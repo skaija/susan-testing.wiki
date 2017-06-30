@@ -30,10 +30,23 @@ products:
 }
 ```
 
-2. Use Nano or some other editor to update this file if needed. Default values can be added for the parameters listed below:
+2. Use Nano or some other editor to enable/disable configuration attributes or to add some more attributes if needed.
 
+## Configuration attributes
+
+### keyword
+Keyword is used to identify the set of locations enabled in autocomplete.
+```
 keyword =
+```
+The allowed keywords are listed in fminames.keywords and the locations for each keyword are listed in fminames.keywords_has_geonames. 
+
+### pattern
+
+```
 pattern = 
+```
+
 lang = fi
 max = 15
 page = 0
