@@ -56,7 +56,7 @@ You will see something like this:
     },
 ```
 ```
-netcdf.json
+$ less netcdf.json
 ```
 ```
 [
@@ -81,13 +81,10 @@ netcdf.json
         "unit" : "1"
 ```
 
-
-
-4. Test the plugin. The URL of the HTTP request contains parameters that have to be delivered to the download plugin
-
+4. Test the plugin. The URL of the HTTP request contains parameters that have to be delivered to the download plugin. You should be able to save the file.
 
 http://hostaname:8080/download?param=temperature,windspeedms,winddirection,humidity,dewpoint&format=grib2 
 
-
+![](https://github.com/skaija/susan-testing/blob/master/Download.PNG)
 
 Note! Replace hostname with your host machine name, by localhost or by host-ip. This depends on the machine that you are using (Cloud server/Native Linux/Mac or Windows).
