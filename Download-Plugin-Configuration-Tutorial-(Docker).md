@@ -118,7 +118,7 @@ You will see something like this:
         "unit" : "1"
 etc...
 ```
-2. Use Nano or some other editor to update these files if needed
+2. Use Nano or some other editor to update these files if needed.
 
 3. Test the plugin. The URL of the HTTP request contains parameters that have to be delivered to the download plugin. You should be able to save the file.
 
