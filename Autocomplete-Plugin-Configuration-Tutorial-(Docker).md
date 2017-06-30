@@ -68,30 +68,36 @@ page = 0
 ```
 
 ### pretty
+Pretty print is used mostly for debugging purposes (and regression tests to spot changes more easily).
 
 ```
 pretty = 0
 ```
 
 ### product
+Product is used to identify a product name to add localized forecast data to the output. The allowed product names are listed in a table autocomplete.products and the forecast parameters for each product in table autocomplete.parameters.
+The default is not to include a forecast in the output.
 
 ```
 product = 
 ```
 
 ### timeformat
+This is used to define the output format as supported by MacGyver::TimeFormatter (iso, xml, timestamp, sql).
 
 ```
 timeformat = iso
 ```
 
 ### locale
+Locale is used to define formatting of locale specific forecast parameters.
 
 ```
 locale = fi_FI 
 ```
 
 ### time
+time is used to define the date and time for the request.
 
 ```
 time =
