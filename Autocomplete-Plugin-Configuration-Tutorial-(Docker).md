@@ -34,7 +34,7 @@ products:
 
 ## Configuration attributes
 
-It is recommended to set the default values for the following parameters in the autocomplete.conf file: 
+It is recommended to set the default values for the following parameters at least in the autocomplete.conf file: 
 * keyword
 * lang
 * max
@@ -50,7 +50,7 @@ keyword =
 The allowed keywords are listed in table **fminames.keywords** and the locations for each keyword are listed in table **fminames.keywords_has_geonames**. 
 
 ### pattern
-Pattern is used to define the beginning of the location name usually typed by the user. SmartMet server converts the UTF8 input to iso-latin-8859-1 and to lower case to make comparisons easier. The collation sevices are in use.
+Pattern is used to define the beginning of the location name usually typed by the user. It gets always changed in practice so it is not very useful to provide a default value for it in the config file. 
 
 ```
 pattern = 
@@ -69,7 +69,7 @@ Maxresults is used to define the number of results to return in one page.
 maxresults = 15
 
 ### page
-Page is used to define the page number. This option works in conjuction with the maxresults option.
+Page is used to define the page number. This option works in conjuction with the maxresults option. It will only be given if you do not want to have the first page of hits.
 
 ```
 page = 0
@@ -83,7 +83,7 @@ pretty = 0
 ```
 
 ### product
-Product is used to identify a product name to add localized forecast data to the output. The allowed product names are listed in a table **autocomplete.products** and the forecast parameters for each product in table **autocomplete.parameters**. The default is not to include a forecast in the output.
+Product is used to identify a product name to add localized forecast data to the output. The allowed product names are listed in a table **autocomplete.products** and the forecast parameters for each product in table **autocomplete.parameters**. The default is not to include a forecast in the output as it is only given if needed.
 
 ```
 product = 
@@ -104,7 +104,7 @@ locale = fi_FI
 ```
 
 ### time
-time is used to define the date and time for the request.
+Time is used to define the date and time for the request. Time is always changed in practice so it is not very useful to provide a default value for it in the config file.
 
 ```
 time =
