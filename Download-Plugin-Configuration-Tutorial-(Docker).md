@@ -58,6 +58,7 @@ You will see something like this:
 ```
 $ less netcdf.json
 ```
+You will see something like this:
 ```
 [
     // Boundary Layer Height
