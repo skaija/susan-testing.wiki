@@ -90,9 +90,10 @@ Each mapping_node contains key-value-pairs where the key can be any of the follo
 * aggregatelength
 
 Review the file netcdf.json:
-
+```
 $ less netcdf.json
 ```
+
 You will see something like this:
 ```
 [
