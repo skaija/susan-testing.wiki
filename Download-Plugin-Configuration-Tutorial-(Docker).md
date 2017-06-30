@@ -9,7 +9,7 @@ The Download plugin and the configuration file it uses have been defined in the 
 
 ### File download.conf
 
-The purpose of the file download.conf is to define where the format specific configuration files for parameter mapping can be found.
+The purpose of the file download.conf is to define where the format specific configuration files grib.json and  netcdf.json for parameter mapping can be found.
 
 If you followed the “SmartMet Server Tutorial (Docker)” you have your configuration folders and files in the host machine at $HOME/docker-smartmetserver/smartmetconf but inside Docker they show up under /etc/smartmet. 
 
@@ -23,10 +23,27 @@ You will see something like this:
 gribconfig = "/etc/smartmet/plugins/download/grib.json";
 netcdfconfig = "/etc/smartmet/plugins/download/netcdf.json";
 ```
+Go to the directory where the grib.json and netcdf.json files are and review the files:
 
-2. Use Nano or some other editor to update this file if needed
+### File grib.conf
 
-3. Go to the directory where the grib.json and netcdf.json files are and review the files:
+This file contains a list of elements and each element represents a single QueryData-GRIB_API mapping [ mapping_node1, mapping_node2 ...].
+
+Each mapping_node contains key-value-pairs where the key can be any of the following:
+
+* gribid
+* QueryDataid
+* name
+* offset 
+* divisor
+* leveltype 
+* levelvalue
+* centre
+* aggregatetype
+* aggregatelength
+* templatenumber
+
+Go to the directory where the grib.json and netcdf.json files are and review the files:
 
 ```
 $ less grib.conf
@@ -56,6 +73,14 @@ You will see something like this:
     },
 ```
 ```
+
+
+### File grib.conf
+
+
+
+Review the file netcdf.json:
+
 $ less netcdf.json
 ```
 You will see something like this:
@@ -81,8 +106,9 @@ You will see something like this:
         "longname" : "Land-Sea mask",
         "unit" : "1"
 ```
+2. Use Nano or some other editor to update this file if needed
 
-4. Test the plugin. The URL of the HTTP request contains parameters that have to be delivered to the download plugin. You should be able to save the file.
+3. Test the plugin. The URL of the HTTP request contains parameters that have to be delivered to the download plugin. You should be able to save the file.
 
 http://hostaname:8080/download?param=temperature,windspeedms,winddirection,humidity,dewpoint&format=grib2 
 
