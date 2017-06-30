@@ -34,12 +34,20 @@ products:
 
 ## Configuration attributes
 
+It is recommended to set the default values for the following parameters in the autocomplete.conf file: 
+* keyword
+* lang
+* max
+* pretty
+* timeformat
+* locale
+
 ### keyword
 Keyword is used to identify the set of locations enabled in autocomplete.
 ```
 keyword =
 ```
-The allowed keywords are listed in fminames.keywords and the locations for each keyword are listed in fminames.keywords_has_geonames. 
+The allowed keywords are listed in table **fminames.keywords** and the locations for each keyword are listed in table **fminames.keywords_has_geonames**. 
 
 ### pattern
 Pattern is used to define the beginning of the location name usually typed by the user. SmartMet server converts the UTF8 input to iso-latin-8859-1 and to lower case to make comparisons easier. The collation sevices are in use.
@@ -75,8 +83,7 @@ pretty = 0
 ```
 
 ### product
-Product is used to identify a product name to add localized forecast data to the output. The allowed product names are listed in a table autocomplete.products and the forecast parameters for each product in table autocomplete.parameters.
-The default is not to include a forecast in the output.
+Product is used to identify a product name to add localized forecast data to the output. The allowed product names are listed in a table **autocomplete.products** and the forecast parameters for each product in table **autocomplete.parameters**. The default is not to include a forecast in the output.
 
 ```
 product = 
@@ -105,5 +112,9 @@ time =
 3. Test the plugin. The URL of the HTTP request contains parameters that have to be delivered to the autocomplete plugin. 
 
 http://hostname:8080/autocomplete?pattern=Hel&keyword=ajax_fi_fi
+
+Test with the weather forecast:
+
+http://hostname:8080/autocomplete?pattern=Kuop&keyword=ajax_fi_fi&product=test&time=2017-06-30T14:00
 
 **Note:** Replace hostname with your host machine name, by localhost or by host-ip. This depends on the machine that you are using (Cloud server/Native Linux/Mac or Windows).
