@@ -1,0 +1,50 @@
+# Tutorial
+
+This tutorial explains how to configure the Autocomplete plugin when using Docker.
+
+## Prereqs
+
+Docker software has been installed on some Linux server where you have access to and the smartmetserver docker container is up and running.
+The Autocomplete plugin and the configuration file it uses have been defined in the main configuration file smartmet.conf already.
+
+### File autocomplete.conf
+
+The purpose of the file autocomplete.conf is to define some default parameter values.
+
+If you followed the “SmartMet Server Tutorial (Docker)” you have your configuration folders and files in the host machine at $HOME/docker-smartmetserver/smartmetconf but inside Docker they show up under /etc/smartmet. 
+
+1. Go to the correct directory and enter command below to review the file:
+
+```
+$ less autocomplete.conf
+```
+You will see something like this:
+
+```
+# Product settings
+
+products:
+{
+        rich = [ "Temperature", "WeatherSymbol3" ];
+        test = [ "sunelevation", "Temperature", "WeatherSymbol3" ];
+}
+```
+
+2. Use Nano or some other editor to update this file if needed. Default values can be added for the parameters listed below:
+
+keyword =
+pattern = 
+lang = fi
+max = 15
+page = 0
+pretty = 0
+product = 
+timeformat = iso
+locale = fi_FI 
+time =
+
+3. Test the plugin. The URL of the HTTP request contains parameters that have to be delivered to the autocomplete plugin. 
+
+http://hostname:8080/autocomplete?pattern=Hel&keyword=ajax_fi_fi
+
+**Note:** Replace hostname with your host machine name, by localhost or by host-ip. This depends on the machine that you are using (Cloud server/Native Linux/Mac or Windows).
