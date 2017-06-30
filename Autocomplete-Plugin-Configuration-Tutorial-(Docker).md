@@ -42,20 +42,60 @@ keyword =
 The allowed keywords are listed in fminames.keywords and the locations for each keyword are listed in fminames.keywords_has_geonames. 
 
 ### pattern
+Pattern is used to define the beginning of the location name usually typed by the user. SmartMet server converts the UTF8 input to iso-latin-8859-1 and to lower case to make comparisons easier. The collation sevices are in use.
 
 ```
 pattern = 
 ```
 
-lang = fi
-max = 15
-page = 0
-pretty = 0
-product = 
-timeformat = iso
-locale = fi_FI 
-time =
+### lang
+Lang is used to define the selected language using a 2-character language ISO-code. If no specific translation exists for a location, the primary name for the location will be returned
 
+```
+lang = fi
+```
+
+### maxresults
+Maxresults is used to define the number of results to return in one page.
+
+maxresults = 15
+
+### page
+Page is used to define the page number. This option works in conjuction with the maxresults option.
+
+```
+page = 0
+```
+
+### pretty
+
+```
+pretty = 0
+```
+
+### product
+
+```
+product = 
+```
+
+### timeformat
+
+```
+timeformat = iso
+```
+
+### locale
+
+```
+locale = fi_FI 
+```
+
+### time
+
+```
+time =
+```
 3. Test the plugin. The URL of the HTTP request contains parameters that have to be delivered to the autocomplete plugin. 
 
 http://hostname:8080/autocomplete?pattern=Hel&keyword=ajax_fi_fi
