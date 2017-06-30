@@ -124,6 +124,6 @@ etc...
 
 http://hostaname:8080/download?param=temperature,windspeedms,winddirection,humidity,dewpoint&format=grib2 
 
-![](https://github.com/skaija/susan-testing/blob/master/Download.PNG)
+![](https://github.com/fmidev/smartmet-plugin-wms/wiki/images/Download.PNG)
 
 Note! Replace hostname with your host machine name, by localhost or by host-ip. This depends on the machine that you are using (Cloud server/Native Linux/Mac or Windows).
