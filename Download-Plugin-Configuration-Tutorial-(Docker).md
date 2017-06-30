@@ -23,9 +23,8 @@ You will see something like this:
 gribconfig = "/etc/smartmet/plugins/download/grib.json";
 netcdfconfig = "/etc/smartmet/plugins/download/netcdf.json";
 ```
-Go to the directory where the grib.json and netcdf.json files are and review the files:
 
-### File grib.conf
+### File grib.json
 
 This file contains a list of elements and each element represents a single QueryData-GRIB_API mapping [ mapping_node1, mapping_node2 ...].
 
@@ -43,10 +42,10 @@ Each mapping_node contains key-value-pairs where the key can be any of the follo
 * aggregatelength
 * templatenumber
 
-Go to the directory where the grib.json and netcdf.json files are and review the files:
+Go to the directory where the grib.json file is and review the file:
 
 ```
-$ less grib.conf
+$ less grib.json
 ```
 You will see something like this:
 ```
@@ -71,13 +70,24 @@ You will see something like this:
         "newbaseid" : 281,
         "name" : "LandSeaCoverage"
     },
+etc...
 ```
-```
 
+### File netcdf.json
 
-### File grib.conf
+This file contains a list of elements and each element represents a single QueryData-NetCDF_API mapping [ mapping_node1, mapping_node2 ...].
 
+Each mapping_node contains key-value-pairs where the key can be any of the following:
 
+* QueryDataid
+* name
+* standardname
+* longname
+* unit
+* divisor
+* offset
+* aggregatetype
+* aggregatelength
 
 Review the file netcdf.json:
 
@@ -105,8 +115,9 @@ You will see something like this:
         "standardname" : "land_binary_mask",
         "longname" : "Land-Sea mask",
         "unit" : "1"
+etc...
 ```
-2. Use Nano or some other editor to update this file if needed
+2. Use Nano or some other editor to update these files if needed
 
 3. Test the plugin. The URL of the HTTP request contains parameters that have to be delivered to the download plugin. You should be able to save the file.
 
